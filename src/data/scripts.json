@@ -1,0 +1,38 @@
+[
+  {
+    "id": "script-1",
+    "name": "System Snapshot",
+    "description": "Collects basic Windows system information and displays a readable summary.",
+    "code": "Get-ComputerInfo | Select-Object CsName, WindowsProductName, WindowsVersion, OsArchitecture, CsTotalPhysicalMemory"
+  },
+  {
+    "id": "script-2",
+    "name": "Disk Space Report",
+    "description": "Shows free and used space for local drives.",
+    "code": "Get-Volume | Where-Object DriveLetter | Select-Object DriveLetter, FileSystemLabel, FileSystem, Size, SizeRemaining"
+  },
+  {
+    "id": "script-3",
+    "name": "Installed Applications",
+    "description": "Lists common installed application registry entries.",
+    "code": "Get-ItemProperty HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*,HKLM:\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\* -ErrorAction SilentlyContinue | Where-Object DisplayName | Select-Object DisplayName, DisplayVersion, Publisher"
+  },
+  {
+    "id": "script-4",
+    "name": "Network Configuration",
+    "description": "Displays IP configuration details.",
+    "code": "Get-NetIPConfiguration"
+  },
+  {
+    "id": "script-5",
+    "name": "Running Services",
+    "description": "Lists currently running Windows services.",
+    "code": "Get-Service | Where-Object Status -eq 'Running' | Sort-Object DisplayName | Select-Object DisplayName, Name, Status"
+  },
+  {
+    "id": "script-6",
+    "name": "Create Project Folders",
+    "description": "Creates a small standard folder structure under your Documents folder.",
+    "code": "$base = Join-Path $HOME 'Documents\\Projects'\n'Active','Archive','Resources' | ForEach-Object { New-Item -ItemType Directory -Path (Join-Path $base $_) -Force | Out-Null }\nWrite-Host \"Created folders under $base\""
+  }
+]

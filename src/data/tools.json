@@ -1,0 +1,92 @@
+[
+  {
+    "id": "password",
+    "name": "Password Generator",
+    "category": "Security",
+    "description": "Generate a random password locally in your browser."
+  },
+  {
+    "id": "word",
+    "name": "Word & Character Counter",
+    "category": "Text",
+    "description": "Count words, characters and lines."
+  },
+  {
+    "id": "case",
+    "name": "Case Converter",
+    "category": "Text",
+    "description": "Convert text to Title Case locally (one line at a time)."
+  },
+  {
+    "id": "json",
+    "name": "JSON Formatter",
+    "category": "Developer",
+    "description": "Format and validate JSON locally."
+  },
+  {
+    "id": "base64",
+    "name": "Base64 Encoder / Decoder",
+    "category": "Developer",
+    "description": "Encode text, or prefix input with decode: to decode Base64."
+  },
+  {
+    "id": "url",
+    "name": "URL Encoder / Decoder",
+    "category": "Developer",
+    "description": "Encode text, or prefix input with decode: to decode a URL component."
+  },
+  {
+    "id": "uuid",
+    "name": "UUID Generator",
+    "category": "Developer",
+    "description": "Generate UUID identifiers locally."
+  },
+  {
+    "id": "percent",
+    "name": "Percentage Calculator",
+    "category": "Math",
+    "description": "Enter percentage, amount separated by a comma (for example: 15, 240). Shows the percentage value and increase/decrease scenarios."
+  },
+  {
+    "id": "lorem",
+    "name": "Lorem Ipsum Generator",
+    "category": "Text",
+    "description": "Generate placeholder copy."
+  },
+  {
+    "id": "timestamp",
+    "name": "Unix Timestamp Converter",
+    "category": "Developer",
+    "description": "Convert a Unix timestamp (seconds or milliseconds) to local time and UTC."
+  },
+  {
+    "id": "qr",
+    "name": "QR Code Generator",
+    "category": "Utilities",
+    "description": "Planned for a future update. QR generation is not active in V1."
+  },
+  {
+    "id": "diff",
+    "name": "Text Diff Checker",
+    "category": "Text",
+    "description": "Compare two text blocks line by line. Paste the original in the first box and the revised version in the second."
+  },
+  {
+    "id": "slug",
+    "name": "Slug Generator",
+    "category": "Text",
+    "description": "Convert a title into a URL-friendly slug."
+  },
+  {
+    "id": "binary",
+    "name": "Text to Binary",
+    "category": "Developer",
+    "description": "Convert text to binary, or prefix input with decode: to convert binary bytes to text."
+  },
+  {
+    "id": "hex",
+    "name": "Hex Converter",
+    "category": "Developer",
+    "description": "Convert text to hexadecimal, or prefix input with decode: to convert hex bytes to text."
+  }
+]

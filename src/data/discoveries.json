@@ -1,0 +1,966 @@
+[
+  {
+    "id": "discovery-1",
+    "name": "AlternativeTo",
+    "category": "Software alternatives",
+    "url": "https://alternativeto.net/",
+    "description": "Find alternatives to popular software.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "software",
+      "discovery"
+    ],
+    "kind": "discovery",
+    "featured": true
+  },
+  {
+    "id": "discovery-2",
+    "name": "GitHub Explore",
+    "category": "Open source",
+    "url": "https://github.com/explore",
+    "description": "Explore projects and topics across GitHub.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "kind": "discovery",
+    "featured": true
+  },
+  {
+    "id": "discovery-3",
+    "name": "Hacker News",
+    "category": "Technology community",
+    "url": "https://news.ycombinator.com/",
+    "description": "Community-curated technology news and discussion.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "community",
+      "news"
+    ],
+    "kind": "discovery",
+    "featured": true
+  },
+  {
+    "id": "discovery-4",
+    "name": "Product Hunt",
+    "category": "Product discovery",
+    "url": "https://www.producthunt.com/",
+    "description": "Discover new apps, products and maker projects.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "products",
+      "discovery"
+    ],
+    "kind": "discovery",
+    "featured": true
+  },
+  {
+    "id": "discovery-5",
+    "name": "Internet Archive",
+    "category": "Digital library",
+    "url": "https://archive.org/",
+    "description": "Explore a vast collection of digitized materials.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "archive",
+      "knowledge"
+    ],
+    "kind": "discovery",
+    "featured": true
+  },
+  {
+    "id": "discovery-6",
+    "name": "Awesome Lists",
+    "category": "Curated repositories",
+    "url": "https://github.com/sindresorhus/awesome",
+    "description": "A directory of curated lists covering many subjects.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "github",
+      "lists"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-7",
+    "name": "PublicWWW",
+    "category": "Web research",
+    "url": "https://publicwww.com/",
+    "description": "Search publicly visible website source code patterns.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "web",
+      "research"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-8",
+    "name": "Have I Been Pwned",
+    "category": "Account security",
+    "url": "https://haveibeenpwned.com/",
+    "description": "Check whether an email address appears in known data breaches.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "security",
+      "privacy"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-9",
+    "name": "Privacy Guides",
+    "category": "Privacy resources",
+    "url": "https://www.privacyguides.org/",
+    "description": "Guides to privacy-respecting software and practices.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "privacy",
+      "guides"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-10",
+    "name": "DistroWatch",
+    "category": "Linux discovery",
+    "url": "https://distrowatch.com/",
+    "description": "Track and explore Linux and BSD distributions.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "linux",
+      "open-source"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-11",
+    "name": "Roadmap.sh",
+    "category": "Learning paths",
+    "url": "https://roadmap.sh/",
+    "description": "Community roadmaps for technical learning.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "learning",
+      "development"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-12",
+    "name": "ExplainShell",
+    "category": "Command-line learning",
+    "url": "https://explainshell.com/",
+    "description": "Break down shell commands into their components.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "linux",
+      "learning"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-13",
+    "name": "Regex101",
+    "category": "Developer utility",
+    "url": "https://regex101.com/",
+    "description": "Build and test regular expressions.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "developer",
+      "text"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-14",
+    "name": "Can I Use",
+    "category": "Web compatibility",
+    "url": "https://caniuse.com/",
+    "description": "Check browser support for web platform features.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "web",
+      "developer"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-15",
+    "name": "MDN Web Docs",
+    "category": "Documentation",
+    "url": "https://developer.mozilla.org/",
+    "description": "Reference documentation for web technologies.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "web",
+      "learning"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-16",
+    "name": "Project Gutenberg",
+    "category": "Digital library",
+    "url": "https://www.gutenberg.org/",
+    "description": "Read public-domain books online.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "books",
+      "knowledge"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-17",
+    "name": "OpenStreetMap",
+    "category": "Open data",
+    "url": "https://www.openstreetmap.org/",
+    "description": "Explore a collaborative open map of the world.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "maps",
+      "open-data"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-18",
+    "name": "Flathub",
+    "category": "Linux apps",
+    "url": "https://flathub.org/",
+    "description": "Discover desktop applications for Linux.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "linux",
+      "apps"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-19",
+    "name": "F-Droid",
+    "category": "Android open source",
+    "url": "https://f-droid.org/",
+    "description": "Discover free and open-source Android apps.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "android",
+      "open-source"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-20",
+    "name": "Awesome Selfhosted",
+    "category": "Self-hosting catalogue",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "description": "A large catalogue of self-hosted software.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "homelab",
+      "self-hosted"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-21",
+    "name": "Selfh.st",
+    "category": "Self-hosting discovery",
+    "url": "https://selfh.st/",
+    "description": "News and resources for self-hosting enthusiasts.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "homelab",
+      "self-hosted"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-22",
+    "name": "ServeTheHome",
+    "category": "Homelab media",
+    "url": "https://www.servethehome.com/",
+    "description": "Hardware and infrastructure coverage for homelabs.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "hardware",
+      "homelab"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-23",
+    "name": "The Linux Command",
+    "category": "Linux learning",
+    "url": "https://linuxcommand.org/",
+    "description": "Learn practical command-line skills.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "linux",
+      "learning"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-24",
+    "name": "Krebs on Security",
+    "category": "Security journalism",
+    "url": "https://krebsonsecurity.com/",
+    "description": "Independent reporting on security and cybercrime.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "security",
+      "news"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-25",
+    "name": "BleepingComputer",
+    "category": "Technology news",
+    "url": "https://www.bleepingcomputer.com/",
+    "description": "Technology and cybersecurity news and guides.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "security",
+      "windows"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-26",
+    "name": "Cloudflare Radar",
+    "category": "Internet observatory",
+    "url": "https://radar.cloudflare.com/",
+    "description": "Explore internet traffic and connectivity trends.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "internet",
+      "data"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-27",
+    "name": "Speedtest by Ookla",
+    "category": "Network utility",
+    "url": "https://www.speedtest.net/",
+    "description": "Measure internet connection performance.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "networking",
+      "utility"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-28",
+    "name": "Down for Everyone or Just Me",
+    "category": "Website status",
+    "url": "https://downforeveryoneorjustme.com/",
+    "description": "Check whether a website appears unavailable.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "web",
+      "utility"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-29",
+    "name": "TinyWow",
+    "category": "Online utilities",
+    "url": "https://tinywow.com/",
+    "description": "Collection of browser-based file and document tools.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "tools",
+      "productivity"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-30",
+    "name": "Photopea",
+    "category": "Browser creative tool",
+    "url": "https://www.photopea.com/",
+    "description": "Browser-based image editor.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "image",
+      "creative"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-31",
+    "name": "Excalidraw",
+    "category": "Diagramming",
+    "url": "https://excalidraw.com/",
+    "description": "Sketch diagrams and ideas on a virtual whiteboard.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "diagram",
+      "creative"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-32",
+    "name": "CyberChef",
+    "category": "Data utility",
+    "url": "https://gchq.github.io/CyberChef/",
+    "description": "Browser-based toolkit for data transformations.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "data",
+      "security"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-33",
+    "name": "WolframAlpha",
+    "category": "Computational knowledge",
+    "url": "https://www.wolframalpha.com/",
+    "description": "Compute answers across many technical subjects.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "knowledge",
+      "math"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-34",
+    "name": "Instructables",
+    "category": "Maker projects",
+    "url": "https://www.instructables.com/",
+    "description": "Explore hands-on projects and how-to guides.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "maker",
+      "learning"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-35",
+    "name": "Hackaday",
+    "category": "Hardware projects",
+    "url": "https://hackaday.com/",
+    "description": "Discover inventive hardware and engineering projects.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "maker",
+      "hardware"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-36",
+    "name": "Make:",
+    "category": "Maker community",
+    "url": "https://makezine.com/",
+    "description": "Projects and inspiration for makers.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "maker",
+      "community"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-37",
+    "name": "The Old Computer",
+    "category": "Retro computing",
+    "url": "https://www.theoldcomputer.com/",
+    "description": "Explore retro-computing history and resources.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "retro",
+      "computing"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-38",
+    "name": "Radio Garden",
+    "category": "Global radio",
+    "url": "https://radio.garden/",
+    "description": "Explore live radio stations around the world.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "audio",
+      "discovery"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-39",
+    "name": "WindowSwap",
+    "category": "Visual discovery",
+    "url": "https://www.window-swap.com/",
+    "description": "Look through windows around the world.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "curious",
+      "visual"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-40",
+    "name": "Neal.fun",
+    "category": "Web experiments",
+    "url": "https://neal.fun/",
+    "description": "A collection of playful interactive web experiments.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "experiments",
+      "fun"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-41",
+    "name": "A Soft Murmur",
+    "category": "Ambient audio",
+    "url": "https://asoftmurmur.com/",
+    "description": "Mix ambient sounds for focus or atmosphere.",
+    "why": "A useful rabbit hole for curious people.",
+    "tags": [
+      "audio",
+      "productivity"
+    ],
+    "kind": "discovery",
+    "featured": false
+  },
+  {
+    "id": "discovery-42",
+    "name": "OpenAlternative",
+    "category": "Software alternatives",
+    "url": "https://openalternative.co/",
+    "description": "Discover open-source alternatives to popular software.",
+    "why": "Useful when you want to replace a closed or subscription product.",
+    "tags": [
+      "open-source",
+      "software"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-43",
+    "name": "GitHub Trending",
+    "category": "Open-source discovery",
+    "url": "https://github.com/trending",
+    "description": "See repositories gaining attention across GitHub.",
+    "why": "A quick way to spot emerging developer tools and projects.",
+    "tags": [
+      "github",
+      "code"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-44",
+    "name": "GitHub Topics",
+    "category": "Open-source discovery",
+    "url": "https://github.com/topics",
+    "description": "Browse repositories grouped by technology and subject.",
+    "why": "Follow a topic to uncover related projects and communities.",
+    "tags": [
+      "github",
+      "topics"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-45",
+    "name": "Hugging Face",
+    "category": "AI and machine learning",
+    "url": "https://huggingface.co/",
+    "description": "Explore machine-learning models, datasets and demos.",
+    "why": "A major hub for open models and practical AI experimentation.",
+    "tags": [
+      "ai",
+      "models"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-46",
+    "name": "Papers with Code",
+    "category": "AI and research",
+    "url": "https://paperswithcode.com/",
+    "description": "Connect machine-learning research papers with code and benchmarks.",
+    "why": "Move from a research idea to reproducible implementations.",
+    "tags": [
+      "research",
+      "ai"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-47",
+    "name": "Repology",
+    "category": "Open-source discovery",
+    "url": "https://repology.org/",
+    "description": "Compare package versions across many software repositories.",
+    "why": "Useful for checking how projects are packaged across distributions.",
+    "tags": [
+      "linux",
+      "packages"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-48",
+    "name": "SourceForge",
+    "category": "Software discovery",
+    "url": "https://sourceforge.net/",
+    "description": "Browse and find open-source software projects.",
+    "why": "A long-running directory with many niche utilities.",
+    "tags": [
+      "software",
+      "open-source"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-49",
+    "name": "F-Droid",
+    "category": "Mobile and open source",
+    "url": "https://f-droid.org/",
+    "description": "Catalogue of free and open-source Android applications.",
+    "why": "Explore Android apps with source availability and repository details.",
+    "tags": [
+      "android",
+      "open-source"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-50",
+    "name": "IzzyOnDroid",
+    "category": "Mobile and open source",
+    "url": "https://apt.izzysoft.de/fdroid/",
+    "description": "Alternative F-Droid repository featuring additional Android apps.",
+    "why": "A useful second stop for Android open-source discovery.",
+    "tags": [
+      "android",
+      "fdroid"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-51",
+    "name": "Awesome Selfhosted",
+    "category": "Self-hosting",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "description": "Community-maintained list of self-hostable network services and applications.",
+    "why": "A deep catalogue for building a home lab without defaulting to SaaS.",
+    "tags": [
+      "self-hosted",
+      "github"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-52",
+    "name": "Self-Hosted Podcast",
+    "category": "Self-hosting",
+    "url": "https://selfhosted.show/",
+    "description": "Podcast covering self-hosted services, tools and home-lab topics.",
+    "why": "Hear practical experiences from people running their own services.",
+    "tags": [
+      "homelab",
+      "podcast"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-53",
+    "name": "ServeTheHome",
+    "category": "Hardware and homelabs",
+    "url": "https://www.servethehome.com/",
+    "description": "Reviews and guides focused on servers, networking and infrastructure.",
+    "why": "Strong resource for small-server and home-lab hardware research.",
+    "tags": [
+      "servers",
+      "hardware"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-54",
+    "name": "Level1Techs",
+    "category": "Hardware and homelabs",
+    "url": "https://www.level1techs.com/",
+    "description": "Technical coverage of workstations, servers, networking and computing.",
+    "why": "Useful for deeper hardware and infrastructure discussions.",
+    "tags": [
+      "hardware",
+      "community"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-55",
+    "name": "Notebookcheck",
+    "category": "Hardware research",
+    "url": "https://www.notebookcheck.net/",
+    "description": "Detailed laptop, display and hardware reviews and measurements.",
+    "why": "Compare devices using detailed testing rather than headline specs.",
+    "tags": [
+      "reviews",
+      "hardware"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-56",
+    "name": "TechPowerUp",
+    "category": "Hardware research",
+    "url": "https://www.techpowerup.com/",
+    "description": "Graphics-card databases, hardware news and technical utilities.",
+    "why": "Useful for GPU research and component identification.",
+    "tags": [
+      "gpu",
+      "hardware"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-57",
+    "name": "OSDev Wiki",
+    "category": "Learning and experiments",
+    "url": "https://wiki.osdev.org/",
+    "description": "Community wiki about operating-system development.",
+    "why": "A fascinating rabbit hole into how computers boot and operate.",
+    "tags": [
+      "systems",
+      "learning"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-58",
+    "name": "The Linux Documentation Project",
+    "category": "Learning and experiments",
+    "url": "https://tldp.org/",
+    "description": "Collection of Linux guides and documentation.",
+    "why": "Explore foundational Linux administration and command-line topics.",
+    "tags": [
+      "linux",
+      "documentation"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-59",
+    "name": "Command Line Fu",
+    "category": "Learning and experiments",
+    "url": "https://www.commandlinefu.com/",
+    "description": "Community collection of useful command-line snippets.",
+    "why": "Find small shell techniques worth learning and adapting.",
+    "tags": [
+      "terminal",
+      "learning"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-60",
+    "name": "ExplainShell",
+    "category": "Browser tools",
+    "url": "https://explainshell.com/",
+    "description": "Break down shell commands into their component explanations.",
+    "why": "A handy learning aid before running an unfamiliar command.",
+    "tags": [
+      "shell",
+      "learning"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-61",
+    "name": "Regex101",
+    "category": "Browser tools",
+    "url": "https://regex101.com/",
+    "description": "Build, test and explain regular expressions interactively.",
+    "why": "Useful for learning patterns and debugging text matching.",
+    "tags": [
+      "regex",
+      "developer"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-62",
+    "name": "CyberChef",
+    "category": "Browser tools",
+    "url": "https://gchq.github.io/CyberChef/",
+    "description": "Browser-based data transformation and encoding workbench.",
+    "why": "Chain common transformations for analysis and data handling.",
+    "tags": [
+      "data",
+      "browser-tool"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-63",
+    "name": "DevDocs",
+    "category": "Browser tools",
+    "url": "https://devdocs.io/",
+    "description": "Fast, searchable documentation for many developer technologies.",
+    "why": "Keep technical references close without jumping between sites.",
+    "tags": [
+      "documentation",
+      "developer"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-64",
+    "name": "Can I Use",
+    "category": "Browser tools",
+    "url": "https://caniuse.com/",
+    "description": "Check browser support for web platform features.",
+    "why": "Avoid surprises when building cross-browser web projects.",
+    "tags": [
+      "web",
+      "developer"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-65",
+    "name": "Roadmap.sh",
+    "category": "Learning and experiments",
+    "url": "https://roadmap.sh/",
+    "description": "Community roadmaps for learning software and technology skills.",
+    "why": "Turn a broad subject into a structured learning path.",
+    "tags": [
+      "learning",
+      "career"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-66",
+    "name": "Project Gutenberg",
+    "category": "Digital libraries",
+    "url": "https://www.gutenberg.org/",
+    "description": "Free digital library of public-domain books.",
+    "why": "A substantial source of offline-friendly reading material.",
+    "tags": [
+      "books",
+      "public-domain"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-67",
+    "name": "Standard Ebooks",
+    "category": "Digital libraries",
+    "url": "https://standardebooks.org/",
+    "description": "Carefully formatted public-domain ebooks.",
+    "why": "Find polished editions for a personal digital library.",
+    "tags": [
+      "ebooks",
+      "public-domain"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-68",
+    "name": "Internet Archive",
+    "category": "Digital libraries",
+    "url": "https://archive.org/",
+    "description": "Digital library of books, media, software and archived web pages.",
+    "why": "Explore historical material and preserved digital culture.",
+    "tags": [
+      "archive",
+      "history"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-69",
+    "name": "OpenStreetMap",
+    "category": "Maps and data",
+    "url": "https://www.openstreetmap.org/",
+    "description": "Collaborative, open geographic database and map.",
+    "why": "Discover open map data and tools built around it.",
+    "tags": [
+      "maps",
+      "open-data"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-70",
+    "name": "Wikimedia Commons",
+    "category": "Digital libraries",
+    "url": "https://commons.wikimedia.org/",
+    "description": "Media repository of freely usable and public-domain files.",
+    "why": "Find images, audio and media with reusable licensing information.",
+    "tags": [
+      "media",
+      "commons"
+    ],
+    "kind": "discovery"
+  },
+  {
+    "id": "discovery-71",
+    "name": "Our World in Data",
+    "category": "Data and research",
+    "url": "https://ourworldindata.org/",
+    "description": "Research and visualizations on global challenges and trends.",
+    "why": "Explore data-backed explanations across health, energy, society and more.",
+    "tags": [
+      "data",
+      "research"
+    ],
+    "kind": "discovery"
+  }
+]

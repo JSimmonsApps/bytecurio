@@ -1,0 +1,3361 @@
+[
+  {
+    "id": "resource-1",
+    "name": "Proxmox VE",
+    "category": "Virtualization",
+    "url": "https://www.proxmox.com/",
+    "description": "Open-source virtualization platform.",
+    "tags": [
+      "virtualization"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-2",
+    "name": "TrueNAS",
+    "category": "Storage",
+    "url": "https://www.truenas.com/",
+    "description": "Storage platform for home and enterprise labs.",
+    "tags": [
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-3",
+    "name": "OpenWrt",
+    "category": "Networking",
+    "url": "https://openwrt.org/",
+    "description": "Linux operating system for embedded network devices.",
+    "tags": [
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-4",
+    "name": "Pi-hole",
+    "category": "Privacy and networking",
+    "url": "https://pi-hole.net/",
+    "description": "Network-level ad and tracker blocking.",
+    "tags": [
+      "privacy-and-networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-5",
+    "name": "Docker",
+    "category": "Self-hosting",
+    "url": "https://www.docker.com/",
+    "description": "Container platform and ecosystem.",
+    "tags": [
+      "self-hosting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-6",
+    "name": "CasaOS",
+    "category": "Self-hosting",
+    "url": "https://casaos.io/",
+    "description": "Personal cloud and home server interface.",
+    "tags": [
+      "self-hosting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-7",
+    "name": "Immich",
+    "category": "Self-hosting",
+    "url": "https://immich.app/",
+    "description": "Self-hosted photo and video management.",
+    "tags": [
+      "self-hosting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-8",
+    "name": "Jellyfin",
+    "category": "Self-hosting",
+    "url": "https://jellyfin.org/",
+    "description": "Free software media system.",
+    "tags": [
+      "self-hosting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-9",
+    "name": "Emby",
+    "category": "Self-hosting",
+    "url": "https://emby.media/",
+    "description": "Personal media server platform.",
+    "tags": [
+      "self-hosting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-10",
+    "name": "Tailscale",
+    "category": "Networking",
+    "url": "https://tailscale.com/",
+    "description": "Private networking for devices and services.",
+    "tags": [
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-11",
+    "name": "Linux Mint",
+    "category": "Linux",
+    "url": "https://linuxmint.com/",
+    "description": "Accessible desktop Linux distribution.",
+    "tags": [
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-12",
+    "name": "Ubuntu",
+    "category": "Linux",
+    "url": "https://ubuntu.com/",
+    "description": "Popular Linux distribution.",
+    "tags": [
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-13",
+    "name": "Fedora",
+    "category": "Linux",
+    "url": "https://fedoraproject.org/",
+    "description": "Community Linux distribution.",
+    "tags": [
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-14",
+    "name": "Debian",
+    "category": "Linux",
+    "url": "https://www.debian.org/",
+    "description": "Community-maintained Linux distribution.",
+    "tags": [
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-15",
+    "name": "GrapheneOS",
+    "category": "Privacy",
+    "url": "https://grapheneos.org/",
+    "description": "Security-focused Android-based operating system.",
+    "tags": [
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-16",
+    "name": "OpenBSD",
+    "category": "Privacy and security",
+    "url": "https://www.openbsd.org/",
+    "description": "Security-focused Unix-like operating system.",
+    "tags": [
+      "privacy-and-security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-17",
+    "name": "Home Assistant",
+    "category": "Home automation",
+    "url": "https://www.home-assistant.io/",
+    "description": "Open-source home automation.",
+    "tags": [
+      "home-automation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-18",
+    "name": "Kiwix",
+    "category": "Offline resources",
+    "url": "https://www.kiwix.org/",
+    "description": "Offline access to knowledge resources.",
+    "tags": [
+      "offline-resources"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-19",
+    "name": "Internet-in-a-Box",
+    "category": "Offline resources",
+    "url": "https://internet-in-a-box.org/",
+    "description": "Offline learning and information server project.",
+    "tags": [
+      "offline-resources"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-20",
+    "name": "Raspberry Pi",
+    "category": "Hardware",
+    "url": "https://www.raspberrypi.com/",
+    "description": "Small computers and maker ecosystem.",
+    "tags": [
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-21",
+    "name": "Ubiquiti",
+    "category": "Networking",
+    "url": "https://ui.com/",
+    "description": "Networking and connectivity hardware.",
+    "tags": [
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-22",
+    "name": "Ars Technica",
+    "category": "Technology learning",
+    "url": "https://arstechnica.com/",
+    "description": "Technology reporting and analysis.",
+    "tags": [
+      "technology-learning"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-23",
+    "name": "ServeTheHome",
+    "category": "Hardware",
+    "url": "https://www.servethehome.com/",
+    "description": "Server and networking hardware coverage.",
+    "tags": [
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-24",
+    "name": "iFixit",
+    "category": "Repair",
+    "url": "https://www.ifixit.com/",
+    "description": "Repair guides and tool resources.",
+    "tags": [
+      "repair"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-25",
+    "name": "Microsoft Learn",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/",
+    "description": "Official Microsoft technical documentation.",
+    "tags": [
+      "windows"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-26",
+    "name": "ArchWiki",
+    "category": "Linux",
+    "url": "https://wiki.archlinux.org/",
+    "description": "Detailed Linux documentation and guides.",
+    "tags": [
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-27",
+    "name": "Privacy Guides",
+    "category": "Privacy",
+    "url": "https://www.privacyguides.org/",
+    "description": "Privacy-focused software and practices.",
+    "tags": [
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-28",
+    "name": "EFF",
+    "category": "Privacy",
+    "url": "https://www.eff.org/",
+    "description": "Digital rights and privacy advocacy resources.",
+    "tags": [
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-29",
+    "name": "OWASP",
+    "category": "Security",
+    "url": "https://owasp.org/",
+    "description": "Application security projects and guidance.",
+    "tags": [
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-30",
+    "name": "NIST CSRC",
+    "category": "Security",
+    "url": "https://csrc.nist.gov/",
+    "description": "Cybersecurity standards and publications.",
+    "tags": [
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-31",
+    "name": "Immich",
+    "category": "Self-hosting",
+    "url": "https://immich.app/",
+    "description": "Self-hosted photo and video management with mobile backup workflows.",
+    "tags": [
+      "photos",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-32",
+    "name": "Jellyfin",
+    "category": "Media servers",
+    "url": "https://jellyfin.org/",
+    "description": "Free software media system for organizing and streaming personal media.",
+    "tags": [
+      "media",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-33",
+    "name": "Navidrome",
+    "category": "Media servers",
+    "url": "https://www.navidrome.org/",
+    "description": "Lightweight self-hosted music server compatible with Subsonic clients.",
+    "tags": [
+      "music",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-34",
+    "name": "Paperless-ngx",
+    "category": "Self-hosting",
+    "url": "https://docs.paperless-ngx.com/",
+    "description": "Document management system with OCR and searchable archives.",
+    "tags": [
+      "documents",
+      "ocr"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-35",
+    "name": "Vaultwarden",
+    "category": "Self-hosting",
+    "url": "https://github.com/dani-garcia/vaultwarden",
+    "description": "Unofficial lightweight Bitwarden-compatible server implementation. Review project security and maintenance before deployment.",
+    "tags": [
+      "passwords",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-36",
+    "name": "AdGuard Home",
+    "category": "Networking",
+    "url": "https://adguard.com/en/adguard-home/overview.html",
+    "description": "Network-wide DNS filtering and ad/tracker blocking.",
+    "tags": [
+      "dns",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-37",
+    "name": "Unbound",
+    "category": "Networking",
+    "url": "https://www.nlnetlabs.nl/projects/unbound/about/",
+    "description": "Validating, recursive, caching DNS resolver.",
+    "tags": [
+      "dns",
+      "network"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-38",
+    "name": "OPNsense",
+    "category": "Networking",
+    "url": "https://opnsense.org/",
+    "description": "Open-source firewall and routing platform.",
+    "tags": [
+      "firewall",
+      "network"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-39",
+    "name": "pfSense Community Edition",
+    "category": "Networking",
+    "url": "https://www.pfsense.org/",
+    "description": "Firewall and router software for dedicated or virtualized hardware.",
+    "tags": [
+      "firewall",
+      "network"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-40",
+    "name": "Netdata",
+    "category": "Monitoring",
+    "url": "https://www.netdata.cloud/",
+    "description": "Real-time infrastructure and system monitoring with detailed metrics.",
+    "tags": [
+      "monitoring",
+      "servers"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-41",
+    "name": "Uptime Kuma",
+    "category": "Monitoring",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "description": "Self-hosted service uptime monitoring dashboard.",
+    "tags": [
+      "monitoring",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-42",
+    "name": "Beszel",
+    "category": "Monitoring",
+    "url": "https://beszel.dev/",
+    "description": "Lightweight server monitoring with an accessible dashboard.",
+    "tags": [
+      "monitoring",
+      "homelab"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-43",
+    "name": "Proton VPN",
+    "category": "Privacy and security",
+    "url": "https://protonvpn.com/",
+    "description": "VPN service with open-source clients and independently published security information.",
+    "tags": [
+      "vpn",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-44",
+    "name": "Tor Project",
+    "category": "Privacy and security",
+    "url": "https://www.torproject.org/",
+    "description": "Tools and documentation for using the Tor network.",
+    "tags": [
+      "privacy",
+      "network"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-45",
+    "name": "Tails",
+    "category": "Privacy and security",
+    "url": "https://tails.net/",
+    "description": "Portable operating system designed to help preserve privacy and anonymity.",
+    "tags": [
+      "privacy",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-46",
+    "name": "Qubes OS",
+    "category": "Privacy and security",
+    "url": "https://www.qubes-os.org/",
+    "description": "Security-focused operating system using compartmentalization.",
+    "tags": [
+      "security",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-47",
+    "name": "GrapheneOS",
+    "category": "Mobile security",
+    "url": "https://grapheneos.org/",
+    "description": "Privacy and security-focused operating system for supported Pixel devices.",
+    "tags": [
+      "android",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-48",
+    "name": "Fedora",
+    "category": "Linux",
+    "url": "https://fedoraproject.org/",
+    "description": "Community Linux distribution with current technologies and multiple editions.",
+    "tags": [
+      "linux",
+      "desktop"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-49",
+    "name": "Linux Mint",
+    "category": "Linux",
+    "url": "https://linuxmint.com/",
+    "description": "Desktop Linux distribution focused on a familiar and approachable experience.",
+    "tags": [
+      "linux",
+      "desktop"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-50",
+    "name": "Debian",
+    "category": "Linux",
+    "url": "https://www.debian.org/",
+    "description": "Community Linux distribution known for broad architecture and package support.",
+    "tags": [
+      "linux",
+      "server"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-51",
+    "name": "Ubuntu Server",
+    "category": "Linux",
+    "url": "https://ubuntu.com/download/server",
+    "description": "Linux server distribution with extensive documentation and ecosystem support.",
+    "tags": [
+      "linux",
+      "server"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-52",
+    "name": "Proxmox Backup Server",
+    "category": "Backup and storage",
+    "url": "https://www.proxmox.com/en/proxmox-backup-server/overview",
+    "description": "Backup solution designed for virtual environments and physical hosts.",
+    "tags": [
+      "backup",
+      "virtualization"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-53",
+    "name": "Restic",
+    "category": "Backup and storage",
+    "url": "https://restic.net/",
+    "description": "Fast, encrypted, deduplicating backup program.",
+    "tags": [
+      "backup",
+      "encryption"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-54",
+    "name": "Kopia",
+    "category": "Backup and storage",
+    "url": "https://kopia.io/",
+    "description": "Encrypted, deduplicated backup tool with GUI and CLI options.",
+    "tags": [
+      "backup",
+      "encryption"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-55",
+    "name": "OpenMediaVault",
+    "category": "Backup and storage",
+    "url": "https://www.openmediavault.org/",
+    "description": "Network-attached storage platform based on Debian.",
+    "tags": [
+      "nas",
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-56",
+    "name": "Syncthing",
+    "category": "Backup and storage",
+    "url": "https://syncthing.net/",
+    "description": "Continuous file synchronization between trusted devices.",
+    "tags": [
+      "sync",
+      "files"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-57",
+    "name": "Home Assistant",
+    "category": "Home automation",
+    "url": "https://www.home-assistant.io/",
+    "description": "Open-source home automation platform with local control options.",
+    "tags": [
+      "automation",
+      "iot"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-58",
+    "name": "ESPHome",
+    "category": "Home automation",
+    "url": "https://esphome.io/",
+    "description": "Build firmware for ESP devices using configuration files.",
+    "tags": [
+      "iot",
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-59",
+    "name": "Node-RED",
+    "category": "Home automation",
+    "url": "https://nodered.org/",
+    "description": "Flow-based programming tool for wiring devices, APIs and services.",
+    "tags": [
+      "automation",
+      "iot"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-60",
+    "name": "Kiwix",
+    "category": "Offline knowledge",
+    "url": "https://www.kiwix.org/",
+    "description": "Access offline copies of knowledge resources using ZIM files.",
+    "tags": [
+      "offline",
+      "knowledge"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-61",
+    "name": "Internet-in-a-Box",
+    "category": "Offline knowledge",
+    "url": "https://internet-in-a-box.org/",
+    "description": "Offline learning and information server for local networks.",
+    "tags": [
+      "offline",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-62",
+    "name": "Kolibri",
+    "category": "Offline knowledge",
+    "url": "https://learningequality.org/kolibri/",
+    "description": "Offline-first learning platform for education and training.",
+    "tags": [
+      "offline",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-63",
+    "name": "Raspberry Pi",
+    "category": "Hardware",
+    "url": "https://www.raspberrypi.com/",
+    "description": "Small single-board computers and learning resources for projects.",
+    "tags": [
+      "hardware",
+      "maker"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-64",
+    "name": "iFixit",
+    "category": "Repair",
+    "url": "https://www.ifixit.com/",
+    "description": "Repair guides, teardowns and practical hardware repair resources.",
+    "tags": [
+      "repair",
+      "guides"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-65",
+    "name": "NIST Cybersecurity Framework",
+    "category": "Security references",
+    "url": "https://www.nist.gov/cyberframework",
+    "description": "Framework for understanding and managing cybersecurity risk.",
+    "tags": [
+      "security",
+      "framework"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-66",
+    "name": "OWASP Cheat Sheet Series",
+    "category": "Security references",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "description": "Practical application-security guidance and defensive checklists.",
+    "tags": [
+      "security",
+      "web"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-67",
+    "name": "Microsoft Learn",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/",
+    "description": "Official technical documentation and learning paths for Microsoft products.",
+    "tags": [
+      "windows",
+      "documentation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-68",
+    "name": "Windows Sysinternals",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/",
+    "description": "Advanced Windows troubleshooting and diagnostic utilities from Microsoft.",
+    "tags": [
+      "windows",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-69",
+    "name": "Microsoft PowerToys",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/",
+    "description": "Official documentation and tools for Windows productivity.",
+    "tags": [
+      "windows",
+      "productivity"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-70",
+    "name": "ArchWiki",
+    "category": "Linux",
+    "url": "https://wiki.archlinux.org/",
+    "description": "Detailed community-maintained Linux documentation and troubleshooting reference.",
+    "tags": [
+      "linux",
+      "documentation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-71",
+    "name": "Microsoft Sysinternals",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/sysinternals/",
+    "description": "Advanced Windows troubleshooting and diagnostic utilities from Microsoft.",
+    "tags": [
+      "windows",
+      "diagnostics",
+      "microsoft"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-72",
+    "name": "Windows Terminal",
+    "category": "Windows",
+    "url": "https://github.com/microsoft/terminal",
+    "description": "Modern terminal application for command-line shells and profiles.",
+    "tags": [
+      "windows",
+      "terminal",
+      "open source"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-73",
+    "name": "winget Package Manager",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/windows/package-manager/winget/",
+    "description": "Windows package manager for installing and maintaining applications from configured sources.",
+    "tags": [
+      "windows",
+      "packages",
+      "automation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-74",
+    "name": "Autoruns",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/sysinternals/downloads/autoruns",
+    "description": "Inspect programs and components configured to start automatically.",
+    "tags": [
+      "windows",
+      "startup",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-75",
+    "name": "Process Explorer",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/sysinternals/downloads/process-explorer",
+    "description": "Detailed process inspection utility for Windows troubleshooting.",
+    "tags": [
+      "windows",
+      "processes",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-76",
+    "name": "Process Monitor",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/sysinternals/downloads/procmon",
+    "description": "Capture real-time file system, registry and process activity for troubleshooting.",
+    "tags": [
+      "windows",
+      "diagnostics",
+      "monitoring"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-77",
+    "name": "HWiNFO",
+    "category": "Hardware",
+    "url": "https://www.hwinfo.com/",
+    "description": "Detailed hardware inventory, sensor monitoring and system reporting.",
+    "tags": [
+      "hardware",
+      "sensors",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-78",
+    "name": "MemTest86",
+    "category": "Hardware",
+    "url": "https://www.memtest86.com/",
+    "description": "Bootable memory testing tool for diagnosing RAM errors.",
+    "tags": [
+      "memory",
+      "hardware",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-79",
+    "name": "OCCT",
+    "category": "Hardware",
+    "url": "https://www.ocbase.com/",
+    "description": "Stress testing and stability diagnostics for PC components.",
+    "tags": [
+      "hardware",
+      "stability",
+      "testing"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-80",
+    "name": "FurMark",
+    "category": "Hardware",
+    "url": "https://www.geeks3d.com/furmark/",
+    "description": "GPU stress testing and graphics-card stability checking.",
+    "tags": [
+      "gpu",
+      "testing",
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-81",
+    "name": "smartmontools",
+    "category": "Storage",
+    "url": "https://www.smartmontools.org/",
+    "description": "Utilities for monitoring storage-device health using SMART data.",
+    "tags": [
+      "storage",
+      "smart",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-82",
+    "name": "Clonezilla",
+    "category": "Storage",
+    "url": "https://clonezilla.org/",
+    "description": "Disk imaging and cloning solution for backup and migration workflows.",
+    "tags": [
+      "storage",
+      "imaging",
+      "backup"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-83",
+    "name": "Rescuezilla",
+    "category": "Storage",
+    "url": "https://rescuezilla.com/",
+    "description": "Graphical disk imaging and recovery utility compatible with Clonezilla images.",
+    "tags": [
+      "storage",
+      "recovery",
+      "backup"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-84",
+    "name": "OpenZFS",
+    "category": "Storage",
+    "url": "https://openzfs.org/",
+    "description": "Advanced storage platform with snapshots, checksums and data integrity features.",
+    "tags": [
+      "storage",
+      "filesystem",
+      "integrity"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-85",
+    "name": "BorgBackup",
+    "category": "Storage",
+    "url": "https://www.borgbackup.org/",
+    "description": "Deduplicating, compressed and authenticated backup software.",
+    "tags": [
+      "backup",
+      "deduplication",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-86",
+    "name": "NetBox",
+    "category": "Networking",
+    "url": "https://netbox.dev/",
+    "description": "Infrastructure resource modelling for networks, IP addresses and data centres.",
+    "tags": [
+      "networking",
+      "documentation",
+      "ipam"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-87",
+    "name": "Technitium DNS Server",
+    "category": "Networking",
+    "url": "https://technitium.com/dns/",
+    "description": "Self-hostable DNS server with filtering, forwarding and authoritative zones.",
+    "tags": [
+      "dns",
+      "self-hosted",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-88",
+    "name": "OpenSpeedTest",
+    "category": "Networking",
+    "url": "https://openspeedtest.com/",
+    "description": "Self-hosted internet and LAN speed testing application.",
+    "tags": [
+      "networking",
+      "testing",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-89",
+    "name": "iperf3",
+    "category": "Networking",
+    "url": "https://iperf.fr/",
+    "description": "Measure network throughput between systems on a local network or across links.",
+    "tags": [
+      "networking",
+      "diagnostics",
+      "throughput"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-90",
+    "name": "Portainer",
+    "category": "Self-hosting",
+    "url": "https://www.portainer.io/",
+    "description": "Web interface for managing Docker and container environments.",
+    "tags": [
+      "docker",
+      "containers",
+      "management"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-91",
+    "name": "Dockge",
+    "category": "Self-hosting",
+    "url": "https://github.com/louislam/dockge",
+    "description": "Self-hosted interface for managing Docker Compose stacks.",
+    "tags": [
+      "docker",
+      "compose",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-92",
+    "name": "Caddy",
+    "category": "Self-hosting",
+    "url": "https://caddyserver.com/",
+    "description": "Web server and reverse proxy with automatic HTTPS capabilities.",
+    "tags": [
+      "reverse-proxy",
+      "https",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-93",
+    "name": "Authentik",
+    "category": "Self-hosting",
+    "url": "https://goauthentik.io/",
+    "description": "Identity provider for single sign-on and access management in self-hosted environments.",
+    "tags": [
+      "identity",
+      "sso",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-94",
+    "name": "Nextcloud",
+    "category": "Self-hosting",
+    "url": "https://nextcloud.com/",
+    "description": "Self-hosted collaboration platform for files, calendars and contacts.",
+    "tags": [
+      "files",
+      "collaboration",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-95",
+    "name": "Forgejo",
+    "category": "Self-hosting",
+    "url": "https://forgejo.org/",
+    "description": "Self-hosted software forge for Git repositories and collaboration.",
+    "tags": [
+      "git",
+      "development",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-96",
+    "name": "Gitea",
+    "category": "Self-hosting",
+    "url": "https://about.gitea.com/",
+    "description": "Lightweight self-hosted Git service for personal and team projects.",
+    "tags": [
+      "git",
+      "development",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-97",
+    "name": "Mullvad Browser",
+    "category": "Privacy",
+    "url": "https://mullvad.net/browser",
+    "description": "Privacy-focused browser designed to reduce tracking and fingerprinting.",
+    "tags": [
+      "browser",
+      "privacy",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-98",
+    "name": "Cryptomator",
+    "category": "Privacy",
+    "url": "https://cryptomator.org/",
+    "description": "Client-side encryption for files stored locally or with cloud providers.",
+    "tags": [
+      "encryption",
+      "files",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-99",
+    "name": " age",
+    "category": "Privacy",
+    "url": "https://age-encryption.org/",
+    "description": "Simple, modern file encryption tool for individuals and automation.",
+    "tags": [
+      "encryption",
+      "files",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-100",
+    "name": "Ventoy",
+    "category": "Linux",
+    "url": "https://www.ventoy.net/",
+    "description": "Bootable USB solution for carrying and launching multiple ISO images.",
+    "tags": [
+      "linux",
+      "boot",
+      "usb"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-101",
+    "name": "Fedora Documentation",
+    "category": "Linux",
+    "url": "https://docs.fedoraproject.org/",
+    "description": "Official guides for installing, configuring and administering Fedora Linux.",
+    "tags": [
+      "linux",
+      "documentation",
+      "fedora"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-102",
+    "name": "Debian Administrator Handbook",
+    "category": "Linux",
+    "url": "https://debian-handbook.info/",
+    "description": "Practical administration reference for Debian systems.",
+    "tags": [
+      "linux",
+      "documentation",
+      "debian"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-103",
+    "name": "CIS Benchmarks",
+    "category": "Security",
+    "url": "https://www.cisecurity.org/cis-benchmarks",
+    "description": "Configuration recommendations for securing operating systems and applications.",
+    "tags": [
+      "security",
+      "hardening",
+      "baseline"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-104",
+    "name": "Microsoft Security Compliance Toolkit",
+    "category": "Security",
+    "url": "https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10",
+    "description": "Microsoft tools and baselines for assessing Windows security configurations.",
+    "tags": [
+      "windows",
+      "security",
+      "hardening"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-105",
+    "name": "iFixit Repair Guides",
+    "category": "Repair",
+    "url": "https://www.ifixit.com/Guide",
+    "description": "Step-by-step repair guides and teardown information for electronics.",
+    "tags": [
+      "repair",
+      "hardware",
+      "guides"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-106",
+    "name": "Microsoft Windows Recovery",
+    "category": "Repair",
+    "url": "https://support.microsoft.com/windows-recovery",
+    "description": "Official Windows recovery and troubleshooting documentation.",
+    "tags": [
+      "windows",
+      "recovery",
+      "troubleshooting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-107",
+    "name": "DevDocs",
+    "category": "Development",
+    "url": "https://devdocs.io/",
+    "description": "Fast, searchable API documentation across many development technologies.",
+    "tags": [
+      "documentation",
+      "development",
+      "reference"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-108",
+    "name": "The Odin Project",
+    "category": "Development",
+    "url": "https://www.theodinproject.com/",
+    "description": "Free, open curriculum for learning web development.",
+    "tags": [
+      "learning",
+      "web",
+      "development"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-109",
+    "name": "Exercism",
+    "category": "Development",
+    "url": "https://exercism.org/",
+    "description": "Practice programming with exercises and mentoring across many languages.",
+    "tags": [
+      "learning",
+      "programming",
+      "practice"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-110",
+    "name": "Ollama",
+    "category": "AI & Data",
+    "url": "https://ollama.com/",
+    "description": "Run and manage large language models locally on supported hardware.",
+    "tags": [
+      "ai",
+      "local",
+      "llm"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-111",
+    "name": "Open WebUI",
+    "category": "AI & Data",
+    "url": "https://openwebui.com/",
+    "description": "Self-hosted interface for working with local and connected language models.",
+    "tags": [
+      "ai",
+      "self-hosted",
+      "llm"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-112",
+    "name": "Hugging Face",
+    "category": "AI & Data",
+    "url": "https://huggingface.co/",
+    "description": "Explore open machine-learning models, datasets and demonstrations.",
+    "tags": [
+      "ai",
+      "models",
+      "datasets"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-113",
+    "name": "Kiwix Hotspot",
+    "category": "Offline",
+    "url": "https://www.kiwix.org/",
+    "description": "Create a local offline knowledge library accessible over Wi-Fi.",
+    "tags": [
+      "offline",
+      "knowledge",
+      "local-network"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-114",
+    "name": "ArchiveBox",
+    "category": "Offline",
+    "url": "https://archivebox.io/",
+    "description": "Self-hosted tool for archiving websites and preserving personal web research.",
+    "tags": [
+      "offline",
+      "archiving",
+      "research"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-115",
+    "name": "Windows Sandbox",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/windows/security/application-security/application-isolation/windows-sandbox/",
+    "description": "Disposable isolated desktop environment for safely testing software.",
+    "tags": [
+      "windows",
+      "sandbox",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-116",
+    "name": "Microsoft PowerShell Documentation",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/powershell/",
+    "description": "Official PowerShell documentation, guides and reference material.",
+    "tags": [
+      "windows",
+      "powershell",
+      "scripting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-117",
+    "name": "Windows Performance Toolkit",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/windows-hardware/test/wpt/",
+    "description": "Performance recording and analysis tools for Windows systems.",
+    "tags": [
+      "windows",
+      "performance",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-118",
+    "name": "Windows File Recovery",
+    "category": "Storage",
+    "url": "https://support.microsoft.com/windows/windows-file-recovery",
+    "description": "Microsoft command-line utility for recovering deleted local files.",
+    "tags": [
+      "windows",
+      "recovery",
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-119",
+    "name": "GSmartControl",
+    "category": "Storage",
+    "url": "https://gsmartcontrol.shaduri.dev/",
+    "description": "Graphical interface for inspecting drive SMART health data.",
+    "tags": [
+      "storage",
+      "smart",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-120",
+    "name": "HDDScan",
+    "category": "Storage",
+    "url": "https://hddscan.com/",
+    "description": "Drive diagnostics and surface testing utility.",
+    "tags": [
+      "storage",
+      "hardware",
+      "diagnostics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-121",
+    "name": "SystemRescue",
+    "category": "Repair",
+    "url": "https://www.system-rescue.org/",
+    "description": "Bootable Linux toolkit for rescuing and repairing systems.",
+    "tags": [
+      "recovery",
+      "linux",
+      "repair"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-122",
+    "name": "3DMark",
+    "category": "Hardware",
+    "url": "https://www.3dmark.com/",
+    "description": "Popular graphics and gaming performance benchmark suite.",
+    "tags": [
+      "gaming",
+      "gpu",
+      "benchmark"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-123",
+    "name": "NVIDIA System Management Interface",
+    "category": "Hardware",
+    "url": "https://developer.nvidia.com/system-management-interface",
+    "description": "Command-line monitoring and management utility for NVIDIA GPUs.",
+    "tags": [
+      "gpu",
+      "nvidia",
+      "monitoring"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-124",
+    "name": "AMD Software: Adrenalin Edition",
+    "category": "Hardware",
+    "url": "https://www.amd.com/en/products/software/adrenalin.html",
+    "description": "AMD graphics driver, tuning, capture and performance software.",
+    "tags": [
+      "amd",
+      "gpu",
+      "drivers"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-125",
+    "name": "Intel Driver & Support Assistant",
+    "category": "Hardware",
+    "url": "https://www.intel.com/content/www/us/en/support/detect.html",
+    "description": "Detects Intel hardware and helps locate supported driver updates.",
+    "tags": [
+      "intel",
+      "drivers",
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-126",
+    "name": "Wi-Fi Analyzer",
+    "category": "Networking",
+    "url": "https://www.microsoft.com/store/apps/9nblggh33n0n",
+    "description": "Windows utility category for inspecting nearby Wi-Fi networks; check publisher and availability.",
+    "tags": [
+      "wifi",
+      "networking",
+      "windows"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-127",
+    "name": "Fing",
+    "category": "Networking",
+    "url": "https://www.fing.com/",
+    "description": "Network discovery and device inventory tools.",
+    "tags": [
+      "networking",
+      "inventory",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-128",
+    "name": "GNS3",
+    "category": "Networking",
+    "url": "https://www.gns3.com/",
+    "description": "Network emulation platform for learning and testing network designs.",
+    "tags": [
+      "networking",
+      "lab",
+      "simulation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-129",
+    "name": "EVE-NG",
+    "category": "Networking",
+    "url": "https://www.eve-ng.net/",
+    "description": "Multi-vendor network emulation environment for virtual labs.",
+    "tags": [
+      "networking",
+      "lab",
+      "simulation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-130",
+    "name": "Unbound DNS",
+    "category": "Networking",
+    "url": "https://nlnetlabs.nl/projects/unbound/about/",
+    "description": "Validating, recursive, caching DNS resolver.",
+    "tags": [
+      "dns",
+      "privacy",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-131",
+    "name": "CrowdSec",
+    "category": "Security",
+    "url": "https://www.crowdsec.net/",
+    "description": "Collaborative security engine for detecting and responding to malicious behaviour.",
+    "tags": [
+      "security",
+      "self-hosted",
+      "defense"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-132",
+    "name": "Wazuh",
+    "category": "Security",
+    "url": "https://wazuh.com/",
+    "description": "Open-source security monitoring, threat detection and endpoint visibility platform.",
+    "tags": [
+      "security",
+      "monitoring",
+      "siem"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-133",
+    "name": "Lynis",
+    "category": "Security",
+    "url": "https://cisofy.com/lynis/",
+    "description": "Security auditing tool for Unix-like systems.",
+    "tags": [
+      "security",
+      "linux",
+      "audit"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-134",
+    "name": "OpenSCAP",
+    "category": "Security",
+    "url": "https://www.open-scap.org/",
+    "description": "Tools for automated security compliance assessment on Linux.",
+    "tags": [
+      "security",
+      "compliance",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-135",
+    "name": "MITRE ATT&CK",
+    "category": "Security",
+    "url": "https://attack.mitre.org/",
+    "description": "Knowledge base of adversary tactics and techniques for defensive security work.",
+    "tags": [
+      "security",
+      "threat-intelligence",
+      "research"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-136",
+    "name": "CISA Secure Our World",
+    "category": "Security",
+    "url": "https://www.cisa.gov/secure-our-world",
+    "description": "Practical public guidance for improving everyday cyber hygiene.",
+    "tags": [
+      "security",
+      "awareness",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-137",
+    "name": "KeePassXC Documentation",
+    "category": "Privacy",
+    "url": "https://keepassxc.org/docs/",
+    "description": "Documentation for local, encrypted password database management.",
+    "tags": [
+      "privacy",
+      "passwords",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-138",
+    "name": "VeraCrypt Documentation",
+    "category": "Privacy",
+    "url": "https://veracrypt.fr/en/Documentation.html",
+    "description": "Documentation for creating encrypted volumes and protecting stored data.",
+    "tags": [
+      "privacy",
+      "encryption",
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-139",
+    "name": "Tor Project Support",
+    "category": "Privacy",
+    "url": "https://support.torproject.org/",
+    "description": "Official guides for using Tor Browser and understanding its protections.",
+    "tags": [
+      "privacy",
+      "browser",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-140",
+    "name": "EFF Surveillance Self-Defense",
+    "category": "Privacy",
+    "url": "https://ssd.eff.org/",
+    "description": "Threat-model-based guides for protecting digital privacy and security.",
+    "tags": [
+      "privacy",
+      "security",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-141",
+    "name": "GrapheneOS Usage Guide",
+    "category": "Privacy",
+    "url": "https://grapheneos.org/usage",
+    "description": "Practical documentation for privacy and security features on supported devices.",
+    "tags": [
+      "mobile",
+      "privacy",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-142",
+    "name": "Linux From Scratch",
+    "category": "Linux",
+    "url": "https://www.linuxfromscratch.org/",
+    "description": "Educational project for building a Linux system from source.",
+    "tags": [
+      "linux",
+      "learning",
+      "systems"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-143",
+    "name": "NixOS Manual",
+    "category": "Linux",
+    "url": "https://nixos.org/manual/nixos/stable/",
+    "description": "Documentation for declarative Linux system configuration.",
+    "tags": [
+      "linux",
+      "configuration",
+      "automation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-144",
+    "name": "Arch Linux Wiki",
+    "category": "Linux",
+    "url": "https://wiki.archlinux.org/",
+    "description": "Detailed community-maintained Linux documentation and troubleshooting knowledge.",
+    "tags": [
+      "linux",
+      "wiki",
+      "troubleshooting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-145",
+    "name": "Pro Git Book",
+    "category": "Development",
+    "url": "https://git-scm.com/book/en/v2",
+    "description": "Free book covering Git fundamentals and advanced workflows.",
+    "tags": [
+      "git",
+      "development",
+      "learning"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-146",
+    "name": "The Missing Semester",
+    "category": "Development",
+    "url": "https://missing.csail.mit.edu/",
+    "description": "Practical computer skills including shell, editors, version control and debugging.",
+    "tags": [
+      "development",
+      "learning",
+      "terminal"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-147",
+    "name": "MDN Web Docs",
+    "category": "Development",
+    "url": "https://developer.mozilla.org/",
+    "description": "Reference and learning material for web standards and browser technologies.",
+    "tags": [
+      "web",
+      "development",
+      "reference"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-148",
+    "name": "OWASP Juice Shop",
+    "category": "Development",
+    "url": "https://owasp.org/www-project-juice-shop/",
+    "description": "Intentionally vulnerable training application for legal, controlled security learning.",
+    "tags": [
+      "security",
+      "learning",
+      "web"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-149",
+    "name": "LocalAI",
+    "category": "AI & Automation",
+    "url": "https://localai.io/",
+    "description": "Self-hosted local AI inference server with OpenAI-compatible API options.",
+    "tags": [
+      "ai",
+      "local",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-150",
+    "name": "Ollama Documentation",
+    "category": "AI & Automation",
+    "url": "https://docs.ollama.com/",
+    "description": "Guides for running and managing local language models.",
+    "tags": [
+      "ai",
+      "local",
+      "models"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-151",
+    "name": "AnythingLLM",
+    "category": "AI & Automation",
+    "url": "https://anythingllm.com/",
+    "description": "Workspace-oriented AI application with local model and document workflows.",
+    "tags": [
+      "ai",
+      "documents",
+      "local"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-152",
+    "name": "Whisper.cpp",
+    "category": "AI & Automation",
+    "url": "https://github.com/ggml-org/whisper.cpp",
+    "description": "Efficient local speech recognition implementation.",
+    "tags": [
+      "ai",
+      "speech",
+      "offline"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-153",
+    "name": "Open Interpreter",
+    "category": "AI & Automation",
+    "url": "https://github.com/OpenInterpreter/open-interpreter",
+    "description": "Open-source project exploring local computer interaction through natural language; review permissions carefully.",
+    "tags": [
+      "ai",
+      "automation",
+      "research"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-154",
+    "name": "Authelia",
+    "category": "Self-hosting",
+    "url": "https://www.authelia.com/",
+    "description": "Authentication and authorization server for protecting web applications.",
+    "tags": [
+      "identity",
+      "security",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-155",
+    "name": "Caddy Documentation",
+    "category": "Self-hosting",
+    "url": "https://caddyserver.com/docs/",
+    "description": "Web server and reverse proxy with automated HTTPS capabilities.",
+    "tags": [
+      "webserver",
+      "proxy",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-156",
+    "name": "Traefik Proxy",
+    "category": "Self-hosting",
+    "url": "https://doc.traefik.io/traefik/",
+    "description": "Cloud-native reverse proxy and ingress routing platform.",
+    "tags": [
+      "proxy",
+      "containers",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-157",
+    "name": "Portainer Documentation",
+    "category": "Self-hosting",
+    "url": "https://docs.portainer.io/",
+    "description": "Management interface for Docker and Kubernetes environments.",
+    "tags": [
+      "docker",
+      "containers",
+      "management"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-158",
+    "name": "Gatus",
+    "category": "Self-hosting",
+    "url": "https://gatus.io/",
+    "description": "Automated service health checks with configurable status pages.",
+    "tags": [
+      "monitoring",
+      "healthchecks",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-159",
+    "name": "Restic Documentation",
+    "category": "Backup",
+    "url": "https://restic.readthedocs.io/",
+    "description": "Encrypted, deduplicated backups to local and remote storage.",
+    "tags": [
+      "backup",
+      "encryption",
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-160",
+    "name": "Syncthing Documentation",
+    "category": "Backup",
+    "url": "https://docs.syncthing.net/",
+    "description": "Continuous peer-to-peer file synchronization across devices.",
+    "tags": [
+      "sync",
+      "backup",
+      "privacy"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-161",
+    "name": "Rclone",
+    "category": "Backup",
+    "url": "https://rclone.org/",
+    "description": "Command-line tool for managing files across cloud and local storage systems.",
+    "tags": [
+      "storage",
+      "sync",
+      "automation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-162",
+    "name": "Immich Documentation",
+    "category": "Media",
+    "url": "https://immich.app/docs/overview/introduction",
+    "description": "Self-hosted photo and video management platform.",
+    "tags": [
+      "photos",
+      "self-hosted",
+      "media"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-163",
+    "name": "Jellyfin Documentation",
+    "category": "Media",
+    "url": "https://jellyfin.org/docs/",
+    "description": "Free software media server for organizing and streaming personal media.",
+    "tags": [
+      "media",
+      "server",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-164",
+    "name": "Audiobookshelf",
+    "category": "Media",
+    "url": "https://www.audiobookshelf.org/",
+    "description": "Self-hosted audiobook and podcast server.",
+    "tags": [
+      "audio",
+      "media",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-165",
+    "name": "Calibre User Manual",
+    "category": "Media",
+    "url": "https://manual.calibre-ebook.com/",
+    "description": "Guide to managing, converting and organizing ebook libraries.",
+    "tags": [
+      "ebooks",
+      "library",
+      "offline"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-166",
+    "name": "Kiwix Help Center",
+    "category": "Offline Knowledge",
+    "url": "https://kiwix.org/en/support/",
+    "description": "Guides for accessing offline copies of educational and reference websites.",
+    "tags": [
+      "offline",
+      "knowledge",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-167",
+    "name": "OpenStreetMap Wiki",
+    "category": "Offline Knowledge",
+    "url": "https://wiki.openstreetmap.org/",
+    "description": "Community mapping documentation and geospatial knowledge resources.",
+    "tags": [
+      "maps",
+      "offline",
+      "geography"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-168",
+    "name": "Wikimedia Dumps",
+    "category": "Offline Knowledge",
+    "url": "https://dumps.wikimedia.org/",
+    "description": "Downloadable data dumps for building offline reference collections.",
+    "tags": [
+      "offline",
+      "knowledge",
+      "data"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-169",
+    "name": "Open Knowledge Maps",
+    "category": "Research",
+    "url": "https://openknowledgemaps.org/",
+    "description": "Visual discovery of scientific literature and research topics.",
+    "tags": [
+      "research",
+      "science",
+      "discovery"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-170",
+    "name": "Semantic Scholar",
+    "category": "Research",
+    "url": "https://www.semanticscholar.org/",
+    "description": "AI-assisted search and discovery for academic research papers.",
+    "tags": [
+      "research",
+      "papers",
+      "science"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-171",
+    "name": "CORE Research",
+    "category": "Research",
+    "url": "https://core.ac.uk/",
+    "description": "Search engine and aggregator for open access research outputs.",
+    "tags": [
+      "research",
+      "open-access",
+      "papers"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-172",
+    "name": "Our World in Data",
+    "category": "Research",
+    "url": "https://ourworldindata.org/",
+    "description": "Research and visualizations on major global challenges and trends.",
+    "tags": [
+      "data",
+      "research",
+      "learning"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-173",
+    "name": "The Turing Way",
+    "category": "Research",
+    "url": "https://the-turing-way.netlify.app/",
+    "description": "Open guide to reproducible, ethical and collaborative data science.",
+    "tags": [
+      "research",
+      "data",
+      "open-source"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-174",
+    "name": "Open Hardware Monitor",
+    "category": "Hardware",
+    "url": "https://openhardwaremonitor.org/",
+    "description": "Monitor temperatures, voltages, fan speeds and load on supported hardware.",
+    "tags": [
+      "hardware",
+      "monitoring",
+      "sensors"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-175",
+    "name": "LibreHardwareMonitor",
+    "category": "Hardware",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "description": "Open-source hardware monitoring library and application for Windows.",
+    "tags": [
+      "hardware",
+      "monitoring",
+      "windows"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-176",
+    "name": "Ventoy Documentation",
+    "category": "Repair",
+    "url": "https://www.ventoy.net/en/doc_start.html",
+    "description": "Guides for creating multiboot USB drives from ISO files.",
+    "tags": [
+      "usb",
+      "recovery",
+      "boot"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-177",
+    "name": "Rufus FAQ",
+    "category": "Repair",
+    "url": "https://github.com/pbatard/rufus/wiki/FAQ",
+    "description": "Guidance for creating bootable USB installation media.",
+    "tags": [
+      "usb",
+      "windows",
+      "boot"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-178",
+    "name": "Microsoft PC Manager",
+    "category": "Windows",
+    "url": "https://pcmanager.microsoft.com/",
+    "description": "Microsoft utility for basic Windows maintenance and system management.",
+    "tags": [
+      "windows",
+      "maintenance",
+      "utility"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-179",
+    "name": "Windows Update Catalog",
+    "category": "Windows",
+    "url": "https://www.catalog.update.microsoft.com/",
+    "description": "Official searchable catalogue for Windows updates and drivers.",
+    "tags": [
+      "windows",
+      "updates",
+      "drivers"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-180",
+    "name": "Microsoft Learn Hardware",
+    "category": "Hardware",
+    "url": "https://learn.microsoft.com/windows-hardware/",
+    "description": "Documentation for Windows hardware, drivers and device development.",
+    "tags": [
+      "hardware",
+      "windows",
+      "drivers"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-181",
+    "name": "Framework Laptop Guides",
+    "category": "Repair",
+    "url": "https://guides.frame.work/",
+    "description": "Repair and upgrade guides for Framework modular laptops.",
+    "tags": [
+      "repair",
+      "hardware",
+      "laptop"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-182",
+    "name": "OpenWrt Documentation",
+    "category": "Networking",
+    "url": "https://openwrt.org/docs/start",
+    "description": "Documentation for configuring and extending OpenWrt routers.",
+    "tags": [
+      "networking",
+      "router",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-183",
+    "name": "Pi-hole Documentation",
+    "category": "Networking",
+    "url": "https://docs.pi-hole.net/",
+    "description": "Guides for network-level DNS filtering and management.",
+    "tags": [
+      "dns",
+      "privacy",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-184",
+    "name": "Home Assistant Documentation",
+    "category": "Self-hosting",
+    "url": "https://www.home-assistant.io/docs/",
+    "description": "Guides for local-first smart home automation and integrations.",
+    "tags": [
+      "automation",
+      "smart-home",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-185",
+    "name": "Zigbee2MQTT",
+    "category": "Self-hosting",
+    "url": "https://www.zigbee2mqtt.io/",
+    "description": "Bridge Zigbee devices to MQTT for flexible local smart home systems.",
+    "tags": [
+      "iot",
+      "automation",
+      "self-hosted"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-186",
+    "name": "Mosquitto MQTT",
+    "category": "Self-hosting",
+    "url": "https://mosquitto.org/documentation/",
+    "description": "Lightweight MQTT message broker for connected devices and automation.",
+    "tags": [
+      "iot",
+      "networking",
+      "messaging"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-187",
+    "name": "HWiNFO Documentation",
+    "category": "Hardware",
+    "url": "https://www.hwinfo.com/",
+    "description": "Official documentation and support resources for detailed Windows hardware monitoring.",
+    "tags": [
+      "hardware",
+      "diagnostics",
+      "monitoring"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-188",
+    "name": "PassMark PerformanceTest",
+    "category": "Diagnostics",
+    "url": "https://www.passmark.com/products/performancetest/",
+    "description": "Benchmarking suite for comparing system performance and identifying bottlenecks.",
+    "tags": [
+      "benchmark",
+      "performance"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-189",
+    "name": "Display Driver Uninstaller",
+    "category": "Repair",
+    "url": "https://www.wagnardsoft.com/",
+    "description": "Utility for removing graphics drivers when troubleshooting problematic driver installations.",
+    "tags": [
+      "gpu",
+      "drivers",
+      "repair"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-190",
+    "name": "Windows Terminal Documentation",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/en-us/windows/terminal/",
+    "description": "Official guide to profiles, panes, settings and command-line workflows in Windows Terminal.",
+    "tags": [
+      "terminal",
+      "command",
+      "line"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-191",
+    "name": "PowerShell Documentation",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/en-us/powershell/",
+    "description": "Official PowerShell language, scripting, administration and reference documentation.",
+    "tags": [
+      "powershell",
+      "scripting"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-192",
+    "name": "Windows Sandbox Documentation",
+    "category": "Windows",
+    "url": "https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/",
+    "description": "Learn how to use disposable isolated desktop environments on supported Windows editions.",
+    "tags": [
+      "sandbox",
+      "isolation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-193",
+    "name": "Windows Hardware Dev Center",
+    "category": "Hardware",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/",
+    "description": "Microsoft resources for drivers, hardware compatibility and Windows device development.",
+    "tags": [
+      "drivers",
+      "hardware"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-194",
+    "name": "NVIDIA Developer",
+    "category": "Hardware",
+    "url": "https://developer.nvidia.com/",
+    "description": "Official NVIDIA developer documentation, tools and GPU computing resources.",
+    "tags": [
+      "gpu",
+      "cuda",
+      "development"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-195",
+    "name": "AMD Developer Central",
+    "category": "Hardware",
+    "url": "https://developer.amd.com/",
+    "description": "AMD developer resources for processors, graphics, ROCm and software optimization.",
+    "tags": [
+      "cpu",
+      "gpu",
+      "development"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-196",
+    "name": "Intel Resource & Design Center",
+    "category": "Hardware",
+    "url": "https://www.intel.com/content/www/us/en/design/resource-design-center.html",
+    "description": "Technical documentation, specifications and development resources for Intel platforms.",
+    "tags": [
+      "cpu",
+      "hardware",
+      "documentation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-197",
+    "name": "Wi-Fi Alliance",
+    "category": "Networking",
+    "url": "https://www.wi-fi.org/",
+    "description": "Wi-Fi standards, certification information and wireless technology education.",
+    "tags": [
+      "wifi",
+      "wireless",
+      "standards"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-198",
+    "name": "Cloudflare Learning Center",
+    "category": "Networking",
+    "url": "https://www.cloudflare.com/learning/",
+    "description": "Accessible explanations of DNS, internet protocols, security and web infrastructure.",
+    "tags": [
+      "dns",
+      "internet",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-199",
+    "name": "RIPE Labs",
+    "category": "Networking",
+    "url": "https://labs.ripe.net/",
+    "description": "Research and technical articles about internet infrastructure, routing and measurement.",
+    "tags": [
+      "internet",
+      "routing",
+      "research"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-200",
+    "name": "Internet Society",
+    "category": "Networking",
+    "url": "https://www.internetsociety.org/",
+    "description": "Educational resources on internet architecture, governance, resilience and access.",
+    "tags": [
+      "internet",
+      "infrastructure"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-201",
+    "name": "DNS-OARC",
+    "category": "Networking",
+    "url": "https://www.dns-oarc.net/",
+    "description": "Community resources and research for DNS operations, measurement and security.",
+    "tags": [
+      "dns",
+      "operations"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-202",
+    "name": "Let’s Encrypt",
+    "category": "Security",
+    "url": "https://letsencrypt.org/",
+    "description": "Free automated certificate authority helping websites deploy HTTPS.",
+    "tags": [
+      "tls",
+      "certificates",
+      "https"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-203",
+    "name": "Mozilla Observatory",
+    "category": "Security",
+    "url": "https://observatory.mozilla.org/",
+    "description": "Website security testing and guidance for improving web security configuration.",
+    "tags": [
+      "web",
+      "security",
+      "testing"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-204",
+    "name": "NIST National Vulnerability Database",
+    "category": "Security",
+    "url": "https://nvd.nist.gov/",
+    "description": "Search vulnerability records, identifiers and security reference information.",
+    "tags": [
+      "vulnerabilities",
+      "cve"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-205",
+    "name": "OpenSSF",
+    "category": "Security",
+    "url": "https://openssf.org/",
+    "description": "Open-source initiative and tools focused on improving software supply-chain security.",
+    "tags": [
+      "open",
+      "source",
+      "supply",
+      "chain"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-206",
+    "name": "Sigstore",
+    "category": "Security",
+    "url": "https://www.sigstore.dev/",
+    "description": "Tools and standards for signing and verifying software artifacts and provenance.",
+    "tags": [
+      "software",
+      "signing",
+      "verification"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-207",
+    "name": "OSV.dev",
+    "category": "Security",
+    "url": "https://osv.dev/",
+    "description": "Open-source vulnerability database with tools for checking dependencies for known issues.",
+    "tags": [
+      "dependency",
+      "vulnerabilities"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-208",
+    "name": "Ansible Documentation",
+    "category": "Automation",
+    "url": "https://docs.ansible.com/",
+    "description": "Documentation for automating configuration, deployment and routine infrastructure tasks.",
+    "tags": [
+      "automation",
+      "configuration"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-209",
+    "name": "Terraform Documentation",
+    "category": "Automation",
+    "url": "https://developer.hashicorp.com/terraform/docs",
+    "description": "Infrastructure-as-code documentation for provisioning and managing infrastructure.",
+    "tags": [
+      "infrastructure",
+      "as",
+      "code"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-210",
+    "name": "GitHub Actions Documentation",
+    "category": "Development",
+    "url": "https://docs.github.com/en/actions",
+    "description": "Official guides for automating software workflows, tests and deployments with GitHub Actions.",
+    "tags": [
+      "ci",
+      "cd",
+      "automation"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-211",
+    "name": "Git Documentation",
+    "category": "Development",
+    "url": "https://git-scm.com/doc",
+    "description": "Reference and tutorials for distributed version control and collaborative software workflows.",
+    "tags": [
+      "version",
+      "control"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-212",
+    "name": "Python Documentation",
+    "category": "Development",
+    "url": "https://docs.python.org/3/",
+    "description": "Official Python language tutorial, library reference and packaging guidance.",
+    "tags": [
+      "python",
+      "programming"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-213",
+    "name": "Rust Documentation",
+    "category": "Development",
+    "url": "https://www.rust-lang.org/learn",
+    "description": "Official Rust learning materials, language reference and standard library documentation.",
+    "tags": [
+      "rust",
+      "programming"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-214",
+    "name": "PostgreSQL Documentation",
+    "category": "Data & Databases",
+    "url": "https://www.postgresql.org/docs/",
+    "description": "Official documentation for the PostgreSQL relational database system.",
+    "tags": [
+      "database",
+      "sql"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-215",
+    "name": "SQLite Documentation",
+    "category": "Data & Databases",
+    "url": "https://www.sqlite.org/docs.html",
+    "description": "Documentation for SQLite, a compact embedded relational database engine.",
+    "tags": [
+      "database",
+      "embedded"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-216",
+    "name": "DuckDB Documentation",
+    "category": "Data & Databases",
+    "url": "https://duckdb.org/docs/",
+    "description": "Analytical database documentation for querying local files and datasets with SQL.",
+    "tags": [
+      "analytics",
+      "data",
+      "sql"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-217",
+    "name": "Grafana Documentation",
+    "category": "Monitoring",
+    "url": "https://grafana.com/docs/",
+    "description": "Guides for dashboards, visualization, alerting and observability workflows.",
+    "tags": [
+      "monitoring",
+      "dashboards",
+      "observability"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-218",
+    "name": "Prometheus Documentation",
+    "category": "Monitoring",
+    "url": "https://prometheus.io/docs/",
+    "description": "Monitoring system and time-series database documentation for metrics and alerting.",
+    "tags": [
+      "metrics",
+      "monitoring"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-219",
+    "name": "Zabbix Documentation",
+    "category": "Monitoring",
+    "url": "https://www.zabbix.com/documentation/current/en/manual",
+    "description": "Enterprise-grade monitoring platform documentation for networks, servers and services.",
+    "tags": [
+      "network",
+      "monitoring"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-220",
+    "name": "Homebrew",
+    "category": "Package management",
+    "url": "https://brew.sh/",
+    "description": "Package manager for installing and managing command-line tools on macOS and Linux.",
+    "tags": [
+      "package",
+      "manager",
+      "cli"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-221",
+    "name": "Winget Documentation",
+    "category": "Package management",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "description": "Microsoft documentation for Windows Package Manager and command-line software installation.",
+    "tags": [
+      "windows",
+      "packages",
+      "winget"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-222",
+    "name": "Chocolatey Documentation",
+    "category": "Package management",
+    "url": "https://docs.chocolatey.org/",
+    "description": "Documentation for Windows software package management and automation.",
+    "tags": [
+      "windows",
+      "packages"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-223",
+    "name": "Scoop",
+    "category": "Package management",
+    "url": "https://scoop.sh/",
+    "description": "Command-line installer for Windows focused on portable developer tools and utilities.",
+    "tags": [
+      "windows",
+      "package",
+      "manager"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-224",
+    "name": "F-Droid Documentation",
+    "category": "Mobile & Android",
+    "url": "https://f-droid.org/",
+    "description": "Repository and documentation for free and open-source Android applications.",
+    "tags": [
+      "android",
+      "open",
+      "source",
+      "apps"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-225",
+    "name": "Android Developers",
+    "category": "Mobile & Android",
+    "url": "https://developer.android.com/",
+    "description": "Official Android platform documentation, development guides and device tooling.",
+    "tags": [
+      "android",
+      "development"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-226",
+    "name": "Apple Platform Security",
+    "category": "Mobile & Device Security",
+    "url": "https://support.apple.com/guide/security/welcome/web",
+    "description": "Apple technical guide explaining platform security architecture and protections.",
+    "tags": [
+      "device",
+      "security"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-227",
+    "name": "Bitwarden Help Center",
+    "category": "Privacy & Identity",
+    "url": "https://bitwarden.com/help/",
+    "description": "Guides for password management, passkeys, secure sharing and account protection.",
+    "tags": [
+      "password",
+      "manager",
+      "passkeys"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-228",
+    "name": "Have I Been Pwned",
+    "category": "Privacy & Identity",
+    "url": "https://haveibeenpwned.com/",
+    "description": "Check whether an email address appears in known data breaches and learn safer account practices.",
+    "tags": [
+      "breach",
+      "awareness",
+      "accounts"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-229",
+    "name": "NASA Earthdata",
+    "category": "Maps & Geospatial",
+    "url": "https://www.earthdata.nasa.gov/",
+    "description": "Open access to Earth science datasets, tools and learning resources.",
+    "tags": [
+      "earth",
+      "observation",
+      "data"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-230",
+    "name": "USGS EarthExplorer",
+    "category": "Maps & Geospatial",
+    "url": "https://earthexplorer.usgs.gov/",
+    "description": "Search and access satellite imagery, aerial photographs and geospatial datasets.",
+    "tags": [
+      "satellite",
+      "imagery",
+      "gis"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-231",
+    "name": "QGIS Documentation",
+    "category": "Maps & Geospatial",
+    "url": "https://docs.qgis.org/",
+    "description": "Guides for open-source geographic information systems and spatial analysis.",
+    "tags": [
+      "gis",
+      "mapping"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-232",
+    "name": "FreeCAD Documentation",
+    "category": "Maker & Electronics",
+    "url": "https://www.freecad.org/",
+    "description": "Documentation for parametric 3D CAD design and engineering workflows.",
+    "tags": [
+      "cad",
+      "3d",
+      "design"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-233",
+    "name": "KiCad Documentation",
+    "category": "Maker & Electronics",
+    "url": "https://docs.kicad.org/",
+    "description": "Guides for electronic schematic capture and printed circuit board design.",
+    "tags": [
+      "electronics",
+      "pcb"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-234",
+    "name": "Arduino Documentation",
+    "category": "Maker & Electronics",
+    "url": "https://docs.arduino.cc/",
+    "description": "Official guides and references for prototyping with Arduino hardware and software.",
+    "tags": [
+      "microcontrollers",
+      "electronics"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-235",
+    "name": "Raspberry Pi Documentation",
+    "category": "Maker & Electronics",
+    "url": "https://www.raspberrypi.com/documentation/",
+    "description": "Official guides for Raspberry Pi hardware, operating systems and projects.",
+    "tags": [
+      "single",
+      "board",
+      "computer",
+      "maker"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-236",
+    "name": "Adafruit Learning System",
+    "category": "Maker & Electronics",
+    "url": "https://learn.adafruit.com/",
+    "description": "Hands-on tutorials for electronics, microcontrollers, sensors and creative computing.",
+    "tags": [
+      "electronics",
+      "tutorials"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-237",
+    "name": "Home Assistant Integrations",
+    "category": "Home automation",
+    "url": "https://www.home-assistant.io/integrations/",
+    "description": "Browse supported integrations and learn how to connect devices and services to Home Assistant.",
+    "tags": [
+      "smart",
+      "home",
+      "integrations"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-238",
+    "name": "Node-RED Documentation",
+    "category": "Home automation",
+    "url": "https://nodered.org/docs/",
+    "description": "Flow-based programming documentation for connecting hardware, APIs and online services.",
+    "tags": [
+      "automation",
+      "flows"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-239",
+    "name": "llama.cpp",
+    "category": "AI & Local Models",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "description": "Efficient local inference framework for running language models across varied hardware.",
+    "tags": [
+      "local",
+      "inference",
+      "llm"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-240",
+    "name": "Hugging Face Learn",
+    "category": "AI & Local Models",
+    "url": "https://huggingface.co/learn",
+    "description": "Courses and tutorials covering machine learning, datasets, models and AI tooling.",
+    "tags": [
+      "machine",
+      "learning",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-241",
+    "name": "Kaggle Learn",
+    "category": "AI & Data",
+    "url": "https://www.kaggle.com/learn",
+    "description": "Short practical courses for Python, data analysis, machine learning and visualization.",
+    "tags": [
+      "data",
+      "science",
+      "machine",
+      "learning"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-242",
+    "name": "Open Data Canada",
+    "category": "AI & Data",
+    "url": "https://open.canada.ca/data/",
+    "description": "Government of Canada open datasets for research, analysis and civic projects.",
+    "tags": [
+      "open",
+      "data",
+      "canada"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-243",
+    "name": "Zenodo",
+    "category": "Research & Knowledge",
+    "url": "https://zenodo.org/",
+    "description": "Open repository for sharing research outputs, datasets, software and other scholarly materials.",
+    "tags": [
+      "research",
+      "repository",
+      "datasets"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-244",
+    "name": "Internet Archive Software Collection",
+    "category": "Offline & Digital Libraries",
+    "url": "https://archive.org/details/software",
+    "description": "Browse preserved software, historical computing materials and digital collections.",
+    "tags": [
+      "software",
+      "preservation",
+      "archive"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-245",
+    "name": "Project Gutenberg",
+    "category": "Offline & Digital Libraries",
+    "url": "https://www.gutenberg.org/",
+    "description": "Large library of free public-domain ebooks in downloadable formats.",
+    "tags": [
+      "ebooks",
+      "public",
+      "domain",
+      "offline"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-246",
+    "name": "Open Library",
+    "category": "Offline & Digital Libraries",
+    "url": "https://openlibrary.org/",
+    "description": "Open catalogue aiming to create a web page for every book ever published.",
+    "tags": [
+      "books",
+      "digital",
+      "library"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-247",
+    "name": "Kiwix Content Library",
+    "category": "Offline & Digital Libraries",
+    "url": "https://library.kiwix.org/",
+    "description": "Browse downloadable ZIM content packages for offline knowledge access.",
+    "tags": [
+      "offline",
+      "knowledge",
+      "zim"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-248",
+    "name": "Linux Foundation Training",
+    "category": "Linux & Infrastructure",
+    "url": "https://training.linuxfoundation.org/",
+    "description": "Training and education resources covering Linux, cloud, networking and open-source infrastructure.",
+    "tags": [
+      "linux",
+      "cloud",
+      "education"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-249",
+    "name": "FreeBSD Handbook",
+    "category": "Linux & Infrastructure",
+    "url": "https://docs.freebsd.org/en/books/handbook/",
+    "description": "Comprehensive handbook for installing, configuring and administering FreeBSD.",
+    "tags": [
+      "bsd",
+      "unix",
+      "administration"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-250",
+    "name": "Proxmox Documentation",
+    "category": "Virtualization",
+    "url": "https://pve.proxmox.com/pve-docs/",
+    "description": "Official administrator documentation for Proxmox VE, backup and software-defined storage.",
+    "tags": [
+      "virtualization",
+      "administration"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-251",
+    "name": "Kubernetes Documentation",
+    "category": "Virtualization & Containers",
+    "url": "https://kubernetes.io/docs/",
+    "description": "Official guides for deploying, scaling and managing containerized applications.",
+    "tags": [
+      "containers",
+      "orchestration"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-252",
+    "name": "Podman Documentation",
+    "category": "Virtualization & Containers",
+    "url": "https://docs.podman.io/",
+    "description": "Documentation for daemonless container management and compatible container workflows.",
+    "tags": [
+      "containers",
+      "linux"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-253",
+    "name": "Incus Documentation",
+    "category": "Virtualization & Containers",
+    "url": "https://linuxcontainers.org/incus/docs/main/",
+    "description": "System container and virtual machine management platform documentation.",
+    "tags": [
+      "containers",
+      "virtual",
+      "machines"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-254",
+    "name": "BorgBackup Documentation",
+    "category": "Backup & Recovery",
+    "url": "https://borgbackup.readthedocs.io/",
+    "description": "Documentation for deduplicating, compressing and authenticated encrypted backups.",
+    "tags": [
+      "backup",
+      "deduplication"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-255",
+    "name": "Kopia Documentation",
+    "category": "Backup & Recovery",
+    "url": "https://kopia.io/docs/",
+    "description": "Guides for encrypted backups, snapshots, policies and repository maintenance.",
+    "tags": [
+      "backup",
+      "snapshots"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-256",
+    "name": "Backblaze B2 Docs",
+    "category": "Backup & Recovery",
+    "url": "https://www.backblaze.com/docs/cloud-storage",
+    "description": "Object storage documentation for offsite backup and application storage workflows.",
+    "tags": [
+      "cloud",
+      "backup",
+      "object",
+      "storage"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-257",
+    "name": "GNU ddrescue Manual",
+    "category": "Storage & Recovery",
+    "url": "https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html",
+    "description": "Manual for recovering data from failing media while minimizing further damage.",
+    "tags": [
+      "data",
+      "recovery",
+      "disks"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-258",
+    "name": "PhotoRec & TestDisk",
+    "category": "Storage & Recovery",
+    "url": "https://www.cgsecurity.org/",
+    "description": "Open-source tools for partition recovery and file recovery from damaged media.",
+    "tags": [
+      "data",
+      "recovery",
+      "partition"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-259",
+    "name": "GParted Documentation",
+    "category": "Storage & Recovery",
+    "url": "https://gparted.org/documentation.php",
+    "description": "Documentation for partition editing, resizing and disk layout management.",
+    "tags": [
+      "disk",
+      "partitions"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-260",
+    "name": "OpenZFS Documentation",
+    "category": "Storage & Recovery",
+    "url": "https://openzfs.github.io/openzfs-docs/",
+    "description": "Technical documentation for ZFS storage pools, snapshots, replication and integrity.",
+    "tags": [
+      "zfs",
+      "storage",
+      "filesystem"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-261",
+    "name": "Samba Documentation",
+    "category": "Networking",
+    "url": "https://www.samba.org/samba/docs/",
+    "description": "Guides for file and print sharing between Linux/Unix and Windows systems.",
+    "tags": [
+      "file",
+      "sharing",
+      "smb"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-262",
+    "name": "WireGuard Quick Start",
+    "category": "Networking",
+    "url": "https://www.wireguard.com/quickstart/",
+    "description": "Official setup and configuration guide for the WireGuard VPN protocol.",
+    "tags": [
+      "vpn",
+      "secure",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-263",
+    "name": "NetBox Documentation",
+    "category": "Networking",
+    "url": "https://netbox.readthedocs.io/",
+    "description": "Network source-of-truth and infrastructure resource modeling documentation.",
+    "tags": [
+      "network",
+      "inventory",
+      "ipam"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-264",
+    "name": "MikroTik Documentation",
+    "category": "Networking",
+    "url": "https://help.mikrotik.com/docs/",
+    "description": "Official manuals and technical references for RouterOS and MikroTik networking equipment.",
+    "tags": [
+      "router",
+      "firewall",
+      "networking"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-265",
+    "name": "Ubiquiti Help Center",
+    "category": "Networking",
+    "url": "https://help.ui.com/",
+    "description": "Official setup, configuration and troubleshooting documentation for UniFi products.",
+    "tags": [
+      "wifi",
+      "networking",
+      "management"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-266",
+    "name": "Wireshark User Guide",
+    "category": "Networking",
+    "url": "https://www.wireshark.org/docs/",
+    "description": "Official guide for packet capture, protocol analysis and network troubleshooting.",
+    "tags": [
+      "packet",
+      "analysis"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-267",
+    "name": "Nmap Reference Guide",
+    "category": "Networking",
+    "url": "https://nmap.org/book/man.html",
+    "description": "Official reference for network discovery and security auditing with Nmap.",
+    "tags": [
+      "network",
+      "discovery",
+      "scanning"
+    ],
+    "kind": "resource"
+  },
+  {
+    "id": "resource-268",
+    "name": "iperf3 Documentation",
+    "category": "Networking",
+    "url": "https://iperf.fr/iperf-doc.php",
+    "description": "Tool for measuring network throughput and diagnosing bandwidth performance.",
+    "tags": [
+      "network",
+      "performance",
+      "throughput"
+    ],
+    "kind": "resource"
+  }
+]

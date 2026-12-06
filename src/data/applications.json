@@ -1,0 +1,1254 @@
+[
+  {
+    "id": "app-1",
+    "name": "7-Zip",
+    "category": "File management",
+    "pricing": "Free, open source",
+    "url": "https://www.7-zip.org/",
+    "description": "File archiver with broad format support.",
+    "tags": [
+      "windows",
+      "archive",
+      "utility"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-2",
+    "name": "VLC",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://www.videolan.org/vlc/",
+    "description": "Plays a wide range of media formats.",
+    "tags": [
+      "media",
+      "player"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-3",
+    "name": "Microsoft PowerToys",
+    "category": "Windows utilities",
+    "pricing": "Free, open source",
+    "url": "https://learn.microsoft.com/windows/powertoys/",
+    "description": "A collection of productivity utilities for Windows.",
+    "tags": [
+      "windows",
+      "productivity"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-4",
+    "name": "Everything",
+    "category": "File management",
+    "pricing": "Free",
+    "url": "https://www.voidtools.com/",
+    "description": "Fast filename search for Windows.",
+    "tags": [
+      "search",
+      "windows"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-5",
+    "name": "ShareX",
+    "category": "Screen capture",
+    "pricing": "Free, open source",
+    "url": "https://getsharex.com/",
+    "description": "Capture, annotate and share screenshots.",
+    "tags": [
+      "capture",
+      "productivity"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-6",
+    "name": "Obsidian",
+    "category": "Productivity",
+    "pricing": "Free for personal use",
+    "url": "https://obsidian.md/",
+    "description": "A local-first knowledge base built around Markdown files.",
+    "tags": [
+      "notes",
+      "knowledge"
+    ],
+    "kind": "application",
+    "featured": true
+  },
+  {
+    "id": "app-7",
+    "name": "KeePass",
+    "category": "Privacy and security",
+    "pricing": "Free, open source",
+    "url": "https://keepass.info/",
+    "description": "Offline password manager.",
+    "tags": [
+      "security",
+      "passwords"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-8",
+    "name": "Bitwarden",
+    "category": "Privacy and security",
+    "pricing": "Free tier; paid options",
+    "url": "https://bitwarden.com/",
+    "description": "Password manager with cross-platform clients.",
+    "tags": [
+      "security",
+      "passwords"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-9",
+    "name": "Kiwix",
+    "category": "Offline resources",
+    "pricing": "Free, open source",
+    "url": "https://www.kiwix.org/",
+    "description": "Access knowledge libraries without an internet connection.",
+    "tags": [
+      "offline",
+      "knowledge"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-10",
+    "name": "Ventoy",
+    "category": "System utilities",
+    "pricing": "Free, open source",
+    "url": "https://www.ventoy.net/",
+    "description": "Create bootable USB media for multiple ISO files.",
+    "tags": [
+      "usb",
+      "windows"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-11",
+    "name": "Rufus",
+    "category": "System utilities",
+    "pricing": "Free, open source",
+    "url": "https://rufus.ie/",
+    "description": "Create bootable USB drives.",
+    "tags": [
+      "usb",
+      "windows"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-12",
+    "name": "CrystalDiskInfo",
+    "category": "Diagnostics",
+    "pricing": "Free, open source",
+    "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+    "description": "Monitor drive health and SMART information.",
+    "tags": [
+      "storage",
+      "diagnostics"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-13",
+    "name": "WizTree",
+    "category": "Storage",
+    "pricing": "Free for personal use",
+    "url": "https://diskanalyzer.com/",
+    "description": "Visualize disk space usage.",
+    "tags": [
+      "storage",
+      "windows"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-14",
+    "name": "HandBrake",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://handbrake.fr/",
+    "description": "Transcode video files.",
+    "tags": [
+      "video",
+      "media"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-15",
+    "name": "Audacity",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://www.audacityteam.org/",
+    "description": "Record and edit audio.",
+    "tags": [
+      "audio",
+      "media"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-16",
+    "name": "GIMP",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://www.gimp.org/",
+    "description": "Image editing and manipulation.",
+    "tags": [
+      "image",
+      "creative"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-17",
+    "name": "OBS Studio",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://obsproject.com/",
+    "description": "Record and stream video.",
+    "tags": [
+      "video",
+      "streaming"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-18",
+    "name": "Notepad++",
+    "category": "Development",
+    "pricing": "Free, open source",
+    "url": "https://notepad-plus-plus.org/",
+    "description": "Lightweight source-code and text editor.",
+    "tags": [
+      "editor",
+      "windows"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-19",
+    "name": "LibreOffice",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://www.libreoffice.org/",
+    "description": "Office productivity suite.",
+    "tags": [
+      "office",
+      "documents"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-20",
+    "name": "Docker Desktop",
+    "category": "Development",
+    "pricing": "Free for some uses; terms apply",
+    "url": "https://www.docker.com/products/docker-desktop/",
+    "description": "Run containerized development environments.",
+    "tags": [
+      "containers",
+      "development"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-21",
+    "name": "VirtualBox",
+    "category": "Virtualization",
+    "pricing": "Free, open source base package",
+    "url": "https://www.virtualbox.org/",
+    "description": "Run virtual machines on desktop systems.",
+    "tags": [
+      "virtualization",
+      "lab"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-22",
+    "name": "WireGuard",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://www.wireguard.com/",
+    "description": "Modern VPN protocol and applications.",
+    "tags": [
+      "networking",
+      "vpn"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-23",
+    "name": "WinSCP",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://winscp.net/",
+    "description": "Secure file transfer client for Windows.",
+    "tags": [
+      "sftp",
+      "files"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-24",
+    "name": "FileZilla",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://filezilla-project.org/",
+    "description": "FTP and related file transfer client.",
+    "tags": [
+      "ftp",
+      "files"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-25",
+    "name": "Home Assistant",
+    "category": "Home automation",
+    "pricing": "Free, open source",
+    "url": "https://www.home-assistant.io/",
+    "description": "Open-source home automation platform.",
+    "tags": [
+      "self-hosted",
+      "automation"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-26",
+    "name": "Proton Pass",
+    "category": "Privacy and security",
+    "pricing": "Free tier; paid options",
+    "url": "https://proton.me/pass",
+    "description": "Password manager from Proton.",
+    "tags": [
+      "security",
+      "passwords"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-27",
+    "name": "Firefox",
+    "category": "Browsers",
+    "pricing": "Free, open source",
+    "url": "https://www.mozilla.org/firefox/",
+    "description": "Independent web browser.",
+    "tags": [
+      "browser",
+      "privacy"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-28",
+    "name": "Brave",
+    "category": "Browsers",
+    "pricing": "Free",
+    "url": "https://brave.com/",
+    "description": "Privacy-focused browser with built-in protections.",
+    "tags": [
+      "browser",
+      "privacy"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-29",
+    "name": "SumatraPDF",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://www.sumatrapdfreader.org/",
+    "description": "Lightweight document reader.",
+    "tags": [
+      "pdf",
+      "reader"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-30",
+    "name": "EverythingToolbar",
+    "category": "Windows utilities",
+    "pricing": "Free, open source",
+    "url": "https://github.com/srwi/EverythingToolbar",
+    "description": "Integrates Everything search into the Windows taskbar.",
+    "tags": [
+      "windows",
+      "search"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-31",
+    "name": "Bulk Rename Utility",
+    "category": "File management",
+    "pricing": "Free for personal use",
+    "url": "https://www.bulkrenameutility.co.uk/",
+    "description": "Batch rename files with flexible rules.",
+    "tags": [
+      "files",
+      "utility"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-32",
+    "name": "PeaZip",
+    "category": "File management",
+    "pricing": "Free, open source",
+    "url": "https://peazip.github.io/",
+    "description": "File archiver and compression utility.",
+    "tags": [
+      "archive",
+      "utility"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-33",
+    "name": "Syncthing",
+    "category": "Backup and sync",
+    "pricing": "Free, open source",
+    "url": "https://syncthing.net/",
+    "description": "Synchronize files directly between devices.",
+    "tags": [
+      "sync",
+      "self-hosted"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-34",
+    "name": "Restic",
+    "category": "Backup and sync",
+    "pricing": "Free, open source",
+    "url": "https://restic.net/",
+    "description": "Encrypted, efficient backup program.",
+    "tags": [
+      "backup",
+      "security"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-35",
+    "name": "FreeFileSync",
+    "category": "Backup and sync",
+    "pricing": "Free, open source",
+    "url": "https://freefilesync.org/",
+    "description": "Compare and synchronize files and folders.",
+    "tags": [
+      "backup",
+      "sync"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-36",
+    "name": "Tailscale",
+    "category": "Networking",
+    "pricing": "Free tier; paid options",
+    "url": "https://tailscale.com/",
+    "description": "Simple private networking built on WireGuard.",
+    "tags": [
+      "networking",
+      "vpn"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-37",
+    "name": "Nmap",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://nmap.org/",
+    "description": "Network discovery and security auditing utility.",
+    "tags": [
+      "networking",
+      "diagnostics"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-38",
+    "name": "Wireshark",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://www.wireshark.org/",
+    "description": "Inspect network traffic with a protocol analyzer.",
+    "tags": [
+      "networking",
+      "analysis"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-39",
+    "name": "Raspberry Pi Imager",
+    "category": "System utilities",
+    "pricing": "Free, open source",
+    "url": "https://www.raspberrypi.com/software/",
+    "description": "Write operating system images to storage media.",
+    "tags": [
+      "raspberry-pi",
+      "imaging"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-40",
+    "name": "Calibre",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://calibre-ebook.com/",
+    "description": "Manage and convert ebook libraries.",
+    "tags": [
+      "ebooks",
+      "library"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-41",
+    "name": "Joplin",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://joplinapp.org/",
+    "description": "Open-source note-taking and task management.",
+    "tags": [
+      "notes",
+      "privacy"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-42",
+    "name": "Thunderbird",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://www.thunderbird.net/",
+    "description": "Email, calendar and contacts client.",
+    "tags": [
+      "email",
+      "productivity"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-43",
+    "name": "Kdenlive",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://kdenlive.org/",
+    "description": "Non-linear video editor.",
+    "tags": [
+      "video",
+      "creative"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-44",
+    "name": "Inkscape",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://inkscape.org/",
+    "description": "Vector graphics editor.",
+    "tags": [
+      "design",
+      "creative"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-45",
+    "name": "KeePassXC",
+    "category": "Privacy and security",
+    "pricing": "Free, open source",
+    "url": "https://keepassxc.org/",
+    "description": "Cross-platform offline password manager.",
+    "tags": [
+      "security",
+      "passwords"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-46",
+    "name": "OpenRGB",
+    "category": "Hardware utilities",
+    "pricing": "Free, open source",
+    "url": "https://openrgb.org/",
+    "description": "Control RGB lighting across supported devices.",
+    "tags": [
+      "hardware",
+      "rgb"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-47",
+    "name": "HWiNFO",
+    "category": "Diagnostics",
+    "pricing": "Free for personal use",
+    "url": "https://www.hwinfo.com/",
+    "description": "Detailed hardware monitoring and reporting.",
+    "tags": [
+      "hardware",
+      "diagnostics"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-48",
+    "name": "CPU-Z",
+    "category": "Diagnostics",
+    "pricing": "Free",
+    "url": "https://www.cpuid.com/softwares/cpu-z.html",
+    "description": "Identify processor, memory and motherboard details.",
+    "tags": [
+      "hardware",
+      "diagnostics"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-49",
+    "name": "GPU-Z",
+    "category": "Diagnostics",
+    "pricing": "Free",
+    "url": "https://www.techpowerup.com/gpuz/",
+    "description": "Identify graphics hardware and monitor sensors.",
+    "tags": [
+      "gpu",
+      "diagnostics"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-50",
+    "name": "Everything Search",
+    "category": "File management",
+    "pricing": "Free",
+    "url": "https://www.voidtools.com/",
+    "description": "Index and find files by name quickly.",
+    "tags": [
+      "search",
+      "files"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-51",
+    "name": "LocalSend",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://localsend.org/",
+    "description": "Share files across nearby devices on a local network.",
+    "tags": [
+      "sharing",
+      "networking"
+    ],
+    "kind": "application",
+    "featured": false
+  },
+  {
+    "id": "app-52",
+    "name": "Everything",
+    "category": "File management",
+    "pricing": "Freeware",
+    "url": "https://www.voidtools.com/",
+    "description": "Instant file and folder search for Windows volumes.",
+    "tags": [
+      "windows",
+      "search",
+      "files"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-53",
+    "name": "Files",
+    "category": "File management",
+    "pricing": "Free, open source",
+    "url": "https://files.community/",
+    "description": "Modern file manager for Windows with tabs and a clean interface.",
+    "tags": [
+      "windows",
+      "file-manager"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-54",
+    "name": "PeaZip",
+    "category": "File management",
+    "pricing": "Free, open source",
+    "url": "https://peazip.github.io/",
+    "description": "Cross-platform archive manager with broad format support.",
+    "tags": [
+      "archive",
+      "compression"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-55",
+    "name": "Bulk Rename Utility",
+    "category": "File management",
+    "pricing": "Free for personal use",
+    "url": "https://www.bulkrenameutility.co.uk/",
+    "description": "Powerful batch file-renaming utility for Windows.",
+    "tags": [
+      "files",
+      "batch"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-56",
+    "name": "EverythingToolbar",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://github.com/srwi/EverythingToolbar",
+    "description": "Bring Everything search into the Windows taskbar.",
+    "tags": [
+      "windows",
+      "search"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-57",
+    "name": "Ditto",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://ditto-cp.sourceforge.io/",
+    "description": "Clipboard manager that keeps a searchable history.",
+    "tags": [
+      "clipboard",
+      "productivity"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-58",
+    "name": "ShareX",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://getsharex.com/",
+    "description": "Capture, annotate and automate screenshots and screen recordings.",
+    "tags": [
+      "screenshots",
+      "capture"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-59",
+    "name": "Greenshot",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://getgreenshot.org/",
+    "description": "Lightweight screenshot utility with annotation features.",
+    "tags": [
+      "screenshots",
+      "capture"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-60",
+    "name": "Obsidian",
+    "category": "Notes and knowledge",
+    "pricing": "Free for personal use",
+    "url": "https://obsidian.md/",
+    "description": "Local-first Markdown knowledge base built around linked notes.",
+    "tags": [
+      "notes",
+      "markdown",
+      "knowledge"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-61",
+    "name": "Joplin",
+    "category": "Notes and knowledge",
+    "pricing": "Free, open source",
+    "url": "https://joplinapp.org/",
+    "description": "Open-source note-taking and to-do application with sync options.",
+    "tags": [
+      "notes",
+      "markdown"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-62",
+    "name": "Logseq",
+    "category": "Notes and knowledge",
+    "pricing": "Free, open source",
+    "url": "https://logseq.com/",
+    "description": "Outliner-style knowledge management with local Markdown and org files.",
+    "tags": [
+      "notes",
+      "knowledge"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-63",
+    "name": "Zotero",
+    "category": "Research",
+    "pricing": "Free, open source",
+    "url": "https://www.zotero.org/",
+    "description": "Collect, organize, cite and share research sources.",
+    "tags": [
+      "research",
+      "citations"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-64",
+    "name": "KeePassXC",
+    "category": "Privacy and security",
+    "pricing": "Free, open source",
+    "url": "https://keepassxc.org/",
+    "description": "Offline password manager using locally stored encrypted databases.",
+    "tags": [
+      "passwords",
+      "security",
+      "offline"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-65",
+    "name": "Cryptomator",
+    "category": "Privacy and security",
+    "pricing": "Free, open source",
+    "url": "https://cryptomator.org/",
+    "description": "Encrypt files before storing them in cloud-synced folders.",
+    "tags": [
+      "encryption",
+      "privacy"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-66",
+    "name": "VeraCrypt",
+    "category": "Privacy and security",
+    "pricing": "Free, open source",
+    "url": "https://www.veracrypt.fr/",
+    "description": "Create encrypted containers and protect storage volumes.",
+    "tags": [
+      "encryption",
+      "storage"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-67",
+    "name": "Bitwarden",
+    "category": "Privacy and security",
+    "pricing": "Free tier; paid plans",
+    "url": "https://bitwarden.com/",
+    "description": "Open-source password manager with cross-platform clients.",
+    "tags": [
+      "passwords",
+      "security"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-68",
+    "name": "LocalSend",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://localsend.org/",
+    "description": "Transfer files between nearby devices over a local network.",
+    "tags": [
+      "files",
+      "network",
+      "cross-platform"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-69",
+    "name": "Syncthing",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://syncthing.net/",
+    "description": "Synchronize files directly between devices without a central cloud.",
+    "tags": [
+      "sync",
+      "network"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-70",
+    "name": "WinSCP",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://winscp.net/",
+    "description": "Secure file transfer client for SFTP, SCP, WebDAV and FTP.",
+    "tags": [
+      "sftp",
+      "network"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-71",
+    "name": "FileZilla",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://filezilla-project.org/",
+    "description": "Cross-platform FTP, FTPS and SFTP file transfer client.",
+    "tags": [
+      "ftp",
+      "network"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-72",
+    "name": "Wireshark",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://www.wireshark.org/",
+    "description": "Inspect and troubleshoot network traffic with a packet analyzer.",
+    "tags": [
+      "network",
+      "diagnostics"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-73",
+    "name": "Nmap",
+    "category": "Networking",
+    "pricing": "Free, open source",
+    "url": "https://nmap.org/",
+    "description": "Network discovery and security auditing utility. Use only on networks you own or are authorized to assess.",
+    "tags": [
+      "network",
+      "security"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-74",
+    "name": "Rufus",
+    "category": "System utilities",
+    "pricing": "Free, open source",
+    "url": "https://rufus.ie/",
+    "description": "Create bootable USB drives from ISO images.",
+    "tags": [
+      "usb",
+      "boot"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-75",
+    "name": "Ventoy",
+    "category": "System utilities",
+    "pricing": "Free, open source",
+    "url": "https://www.ventoy.net/",
+    "description": "Boot multiple ISO and image files from one USB drive.",
+    "tags": [
+      "usb",
+      "boot"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-76",
+    "name": "HWiNFO",
+    "category": "System diagnostics",
+    "pricing": "Free for personal use",
+    "url": "https://www.hwinfo.com/",
+    "description": "Detailed hardware inventory, sensor readings and system monitoring.",
+    "tags": [
+      "hardware",
+      "monitoring"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-77",
+    "name": "GPU-Z",
+    "category": "System diagnostics",
+    "pricing": "Freeware",
+    "url": "https://www.techpowerup.com/gpuz/",
+    "description": "Identify graphics hardware and monitor GPU sensors.",
+    "tags": [
+      "gpu",
+      "diagnostics"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-78",
+    "name": "CPU-Z",
+    "category": "System diagnostics",
+    "pricing": "Freeware",
+    "url": "https://www.cpuid.com/softwares/cpu-z.html",
+    "description": "Identify processor, motherboard, memory and related system details.",
+    "tags": [
+      "cpu",
+      "diagnostics"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-79",
+    "name": "CrystalDiskInfo",
+    "category": "Storage",
+    "pricing": "Free, open source",
+    "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+    "description": "Read drive health and SMART information for supported storage devices.",
+    "tags": [
+      "storage",
+      "health"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-80",
+    "name": "WizTree",
+    "category": "Storage",
+    "pricing": "Free for personal use",
+    "url": "https://diskanalyzer.com/",
+    "description": "Find large files and understand disk-space usage quickly.",
+    "tags": [
+      "storage",
+      "cleanup"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-81",
+    "name": "TreeSize Free",
+    "category": "Storage",
+    "pricing": "Free edition",
+    "url": "https://www.jam-software.com/treesize_free",
+    "description": "Visualize folder and drive space usage on Windows.",
+    "tags": [
+      "storage",
+      "cleanup"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-82",
+    "name": "HandBrake",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://handbrake.fr/",
+    "description": "Convert video files using a broad set of encoding options.",
+    "tags": [
+      "video",
+      "media"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-83",
+    "name": "LosslessCut",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://losslesscut.app/",
+    "description": "Trim and split media files without full re-encoding in supported workflows.",
+    "tags": [
+      "video",
+      "audio"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-84",
+    "name": "Audacity",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://www.audacityteam.org/",
+    "description": "Record and edit audio with a multi-track waveform editor.",
+    "tags": [
+      "audio",
+      "editing"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-85",
+    "name": "Kdenlive",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://kdenlive.org/",
+    "description": "Non-linear video editor for multi-track editing.",
+    "tags": [
+      "video",
+      "editing"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-86",
+    "name": "GIMP",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://www.gimp.org/",
+    "description": "Raster image editor for photo retouching and graphics work.",
+    "tags": [
+      "image",
+      "creative"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-87",
+    "name": "Inkscape",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://inkscape.org/",
+    "description": "Vector graphics editor for SVG illustration and design.",
+    "tags": [
+      "vector",
+      "creative"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-88",
+    "name": "Blender",
+    "category": "Creative",
+    "pricing": "Free, open source",
+    "url": "https://www.blender.org/",
+    "description": "3D creation suite for modeling, animation, rendering and more.",
+    "tags": [
+      "3d",
+      "creative"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-89",
+    "name": "OBS Studio",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://obsproject.com/",
+    "description": "Record screens and stream video with flexible scene composition.",
+    "tags": [
+      "recording",
+      "streaming"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-90",
+    "name": "LibreOffice",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://www.libreoffice.org/",
+    "description": "Offline-capable office suite for documents, spreadsheets and presentations.",
+    "tags": [
+      "office",
+      "offline"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-91",
+    "name": "SumatraPDF",
+    "category": "Productivity",
+    "pricing": "Free, open source",
+    "url": "https://www.sumatrapdfreader.org/",
+    "description": "Fast lightweight reader for PDF and several ebook formats.",
+    "tags": [
+      "pdf",
+      "reader"
+    ],
+    "kind": "application"
+  },
+  {
+    "id": "app-92",
+    "name": "Calibre",
+    "category": "Media",
+    "pricing": "Free, open source",
+    "url": "https://calibre-ebook.com/",
+    "description": "Manage, convert and organize ebook libraries.",
+    "tags": [
+      "ebooks",
+      "library"
+    ],
+    "kind": "application"
+  }
+]
